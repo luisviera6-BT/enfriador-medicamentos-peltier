@@ -1,0 +1,21 @@
+V4 · mm · ancho × fondo × alto
+B · PEQUEÑA
+Madera 298 × 198 × 208. Reserva con TPU, puentes y puño plegado 304 × 222 × 238.
+Cámara bruta 140 × 100 × 110. XPS 40 nominal, marco local de 9.
+Bahía libre 64 × 180 × 190. Entrada 100 × 100 y dos salidas 40 × 100.
+Bandeja 122 × 88 × 9. Ocho pasos de diámetro 27.
+PETG 82,36 g y TPU 285,45 g. Total 367,81 g, 26,27 h a 14 g/h.
+Opción pasiva en lugar de bandeja base. Bandeja 122 × 64 × 9 y dos U 138 × 9 × 5.
+Alojamientos 160 × 23 × 130. Reserva central 140 × 70 × 110 antes de PE.
+Lote alternativo PETG 69,18 g y TPU 285,45 g. Total 354,63 g, 25,33 h.
+
+A · GRANDE
+Madera 338 × 292 × 228. Reserva con TPU, puentes y puño plegado 344 × 316 × 258.
+Cámara 176 × 134 × 130. Con PE de 0,2 quedan 175,6 × 133,6 × 129,6 antes del rack.
+Bahía libre 64 × 274 × 210. Alojamiento frontal y trasero de 160 × 23 × 130 cada uno.
+Dos racks de 148 × 124 con 30 pasos Ø14 a 24. Altura 50 para 13 × 75 y 75 para 13 × 100.
+PETG 456,03 g y TPU 285,45 g con ambos racks. Total 741,48 g, 52,96 h a 14 g/h.
+
+A y B · Ajuste opcional para acumuladores cortos
+Cuatro separadores PETG 80 × 20 × 2. Sumar 9,55 g y 0,68 h al lote correspondiente.
+Variante Igloo sin separadores, 160 × 27 × 130 solo tras medir. Ver docs/autonomia_pasiva.md.

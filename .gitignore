@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+build/
+*.bin
+*.hex
+.env*
+privado/
+
+config.h
+firmware/esp32_ble_wifi/data/
+
+_src/
+prompt.txt
+*.log
+node_modules/
+.pytest_cache/

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 1260 891">
+<defs><pattern id="veta" patternUnits="userSpaceOnUse" width="150" height="28"><rect width="150" height="28" fill="#f3d9ae"/><path d="M0 6 Q38 1 75 6 T150 6 M0 19 Q40 23 75 19 T150 19" stroke="#e5c697" fill="none"/></pattern>
+<pattern id="xps" patternUnits="userSpaceOnUse" width="10" height="10"><rect width="10" height="10" fill="#fff1ad"/><circle cx="5" cy="5" r="1" fill="#bfac60"/></pattern></defs>
+<g transform="translate(63 10) scale(.9)">
+<polygon points="-53.33 962.22 1313.33 962.22 1313.33 5.56 -53.33 5.56" fill="none" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="-36.67 945.56 1296.67 945.56 1296.67 22.22 -36.67 22.22" fill="none" stroke="#000000" stroke-width="2.3" stroke-linejoin="round"/>
+<polyline points="763.33 912.22 1296.67 912.22" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="763.33 878.89 1296.67 878.89" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="763.33 845.56 1296.67 845.56" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="763.33 812.22 1296.67 812.22" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="763.33 945.56 763.33 812.22" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="1096.67 945.56 1096.67 878.89" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="1196.67 945.56 1196.67 912.22" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="773.33" y="832.86" font-family="DejaVu Sans" font-weight="700" font-size="11.33" fill="black">06    USB-C opcional   /   detalle del nicho</text>
+<text x="773.33" y="865.72" font-family="DejaVu Sans" font-weight="400" font-size="10.00" fill="black">Enfriador Peltier abierto   ·   V4   /   GRANDE</text>
+<text x="773.33" y="899.06" font-family="DejaVu Sans" font-weight="700" font-size="10.00" fill="black">SEDEMI     /     Luis Viera     ·     LV</text>
+<text x="773.33" y="932.04" font-family="DejaVu Sans" font-weight="400" font-size="9.00" fill="black">Licencia MIT   ·   Cotas en mm   ·   A3</text>
+<text x="1103.33" y="898.65" font-family="DejaVu Sans" font-weight="400" font-size="8.83" fill="black">Escala   3:1</text>
+<text x="1103.33" y="932.04" font-family="DejaVu Sans" font-weight="400" font-size="9.00" fill="black">2026-12</text>
+<text x="1203.33" y="932.39" font-family="DejaVu Sans" font-weight="700" font-size="10.00" fill="black">Lámina 6/7</text>
+<text x="32" y="84" font-family="DejaVu Sans" font-weight="700" font-size="26.97" fill="black">06    USB-C opcional   /   detalle del nicho</text>
+<text x="1080" y="82" font-family="DejaVu Sans" font-weight="700" font-size="18.27" fill="black">GRANDE</text>
+<polyline points="32 105 1228 105" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="-13.33 843.89 9.67 843.89 9.67 860.89 -13.33 860.89" fill="url(#veta)" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="18.67" y="858.89" font-family="DejaVu Sans" font-weight="400" font-size="12.18" fill="black">Contrachapado</text>
+<polygon points="193.33 843.89 216.33 843.89 216.33 860.89 193.33 860.89" fill="url(#xps)" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="225.33" y="858.89" font-family="DejaVu Sans" font-weight="400" font-size="12.18" fill="black">XPS</text>
+<polygon points="336.67 843.89 359.67 843.89 359.67 860.89 336.67 860.89" fill="#94cbdc" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="368.67" y="858.89" font-family="DejaVu Sans" font-weight="400" font-size="12.18" fill="black">PETG</text>
+<polygon points="623.33 843.89 646.33 843.89 646.33 860.89 623.33 860.89" fill="#ffa456" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="655.33" y="858.89" font-family="DejaVu Sans" font-weight="400" font-size="12.18" fill="black">TPU</text>
+<polygon points="-13.33 897.22 9.67 897.22 9.67 914.22 -13.33 914.22" fill="#e0e4e9" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="18.67" y="912.22" font-family="DejaVu Sans" font-weight="400" font-size="12.18" fill="black">Aluminio</text>
+<polygon points="193.33 897.22 216.33 897.22 216.33 914.22 193.33 914.22" fill="#c0b8db" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="225.33" y="912.22" font-family="DejaVu Sans" font-weight="400" font-size="12.18" fill="black">TEC</text>
+<polygon points="336.67 897.22 359.67 897.22 359.67 914.22 336.67 914.22" fill="#969ba2" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="368.67" y="912.22" font-family="DejaVu Sans" font-weight="400" font-size="12.18" fill="black">Disipador / ventilador</text>
+<polygon points="623.33 897.22 646.33 897.22 646.33 914.22 623.33 914.22" fill="#eaf8ff" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="655.33" y="912.22" font-family="DejaVu Sans" font-weight="400" font-size="12.18" fill="black">Aire</text>
+<text x="60" y="158" font-family="DejaVu Sans" font-weight="700" font-size="19.14" fill="black">P02    •    Vista exterior del inserto PETG</text>
+<polygon points="85 226 525 226 525 506 85 506" fill="#94cbdc" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="105 246 505 246 505 486 105 486" fill="#dcebf6" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="290 366 289.62 371.87 288.47 377.65 286.57 383.22 283.97 388.5 280.7 393.39 276.82 397.82 272.39 401.7 267.5 404.97 262.22 407.57 256.65 409.47 250.87 410.62 245 411 239.13 410.62 233.35 409.47 227.78 407.57 222.5 404.97 217.61 401.7 213.18 397.82 209.3 393.39 206.03 388.5 203.43 383.22 201.53 377.65 200.38 371.87 200 366 200.38 360.13 201.53 354.35 203.43 348.78 206.03 343.5 209.3 338.61 213.18 334.18 217.61 330.3 222.5 327.03 227.78 324.43 233.35 322.53 239.13 321.38 245 321 250.87 321.38 256.65 322.53 262.22 324.43 267.5 327.03 272.39 330.3 276.82 334.18 280.7 338.61 283.97 343.5 286.57 348.78 288.47 354.35 289.62 360.13" fill="#ffffff" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="431 366 430.78 369.39 430.11 372.73 429.02 375.95 427.52 379 425.63 381.83 423.38 384.38 420.83 386.63 418 388.52 414.95 390.02 411.73 391.11 408.39 391.78 405 392 401.61 391.78 398.27 391.11 395.05 390.02 392 388.52 389.17 386.63 386.62 384.38 384.37 381.83 382.48 379 380.98 375.95 379.89 372.73 379.22 369.39 379 366 379.22 362.61 379.89 359.27 380.98 356.05 382.48 353 384.37 350.17 386.62 347.62 389.17 345.37 392 343.48 395.05 341.98 398.27 340.89 401.61 340.22 405 340 408.39 340.22 411.73 340.89 414.95 341.98 418 343.48 420.83 345.37 423.38 347.62 425.63 350.17 427.52 353 429.02 356.05 430.11 359.27 430.78 362.61" fill="#ffffff" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="315 256 455 256 455 316 315 316" fill="#ffffff" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="346" y="292" font-family="DejaVu Sans" font-weight="700" font-size="17.40" fill="black">USB-C</text>
+<text x="215" y="372" font-family="DejaVu Sans" font-weight="700" font-size="18.27" fill="black">12 V</text>
+<text x="388" y="371" font-family="DejaVu Sans" font-weight="700" font-size="13.05" fill="black">LED</text>
+<polyline points="85 552 525 552" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="80 557 90 547" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="520 557 530 547" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="295" y="544" font-family="DejaVu Sans" font-weight="700" font-size="14.79" fill="black">44</text>
+<polyline points="546 226 546 506" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="541 231 551 221" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="541 511 551 501" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="554" y="358" font-family="DejaVu Sans" font-weight="700" font-size="14.79" fill="black">28</text>
+<polyline points="85 506 65 526" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="48" y="548" font-family="DejaVu Sans" font-weight="400" font-size="13.92" fill="black">0</text>
+<text x="620" y="165" font-family="DejaVu Sans" font-weight="700" font-size="20.01" fill="black">Centros X, Y desde abajo a la izquierda</text>
+<text x="620" y="203" font-family="DejaVu Sans" font-weight="400" font-size="14.79" fill="black">Jack Ø9 en (16, 14)   •   LED Ø5,2 en (32, 14)</text>
+<text x="620" y="235" font-family="DejaVu Sans" font-weight="400" font-size="14.79" fill="black">Solo opción PD   /   ventana 14 × 6 en (30, 22)</text>
+<text x="620" y="267" font-family="DejaVu Sans" font-weight="400" font-size="14.79" fill="black">Abrir desde (23, 19) en el fondo de 2 mm.</text>
+<text x="620" y="299" font-family="DejaVu Sans" font-weight="400" font-size="14.79" fill="black">No ampliar el corte en madera ni mover el LED.</text>
+<text x="620" y="370" font-family="DejaVu Sans" font-weight="700" font-size="20.01" fill="black">Espacio libre detrás del frente</text>
+<text x="620" y="408" font-family="DejaVu Sans" font-weight="400" font-size="14.79" fill="black">HUSB238 horizontal   /   22 × 8 × 30 de fondo</text>
+<text x="620" y="440" font-family="DejaVu Sans" font-weight="400" font-size="14.79" fill="black">X 19 a 41, Y 18 a 26. Boca al ras del PETG.</text>
+<text x="620" y="472" font-family="DejaVu Sans" font-weight="400" font-size="14.79" fill="black">Sujetar por detrás y probar la clavija real.</text>
+<text x="620" y="504" font-family="DejaVu Sans" font-weight="400" font-size="14.79" fill="black">Aliviar tracción sin cargar las soldaduras.</text>
+<polyline points="60 602 1198 602" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="60" y="648" font-family="DejaVu Sans" font-weight="700" font-size="20.01" fill="black">Bahía inferior seca   /   reservas de montaje en ancho × fondo × altura</text>
+<text x="60" y="686" font-family="DejaVu Sans" font-weight="400" font-size="14.79" fill="black">Desde el frente hacia atrás, reservar 34 × 75 × 28 para el segundo XL4015 y 26 × 30 × 18 para el OR.</text>
+<text x="60" y="718" font-family="DejaVu Sans" font-weight="400" font-size="14.79" fill="black">Dejar libre el paso de aire. Separar del disipador y comprobar interferencias con las placas base.</text>
+<text x="60" y="750" font-family="DejaVu Sans" font-weight="400" font-size="14.79" fill="black">Solo alimentación PD de 20 V. Ver hardware/conexiones.md antes de energizar.</text>
+</g></svg>

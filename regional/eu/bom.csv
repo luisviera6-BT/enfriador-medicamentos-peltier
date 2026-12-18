@@ -1,0 +1,79 @@
+size,market,group,item,qty,currency,unit,total,date,url,basis,source_currency,source_unit
+B,EU,Cooling,TEC1-12706 kit 120x100 sink 60x40 block 90 fan paste and fasteners,1,EUR,13.8632,13.8632,2026-12-13,https://electronicsecuador.com/product/kits-de-celda-peltier/,EC reference,USD,15
+B,EU,Cooling,Sunon MF40101V1-1000U-G99 4010 12V,1,EUR,6.6402,6.6402,2026-12-13,https://www.digikey.de/de/products/detail/sunon-fans/MF40101V1-1000U-G99/7927774,regional,EUR,6.6402
+B,EU,Cooling,XL4015 CC CV,1,EUR,10.0000,10.0000,2026-12-13,https://store.mectronica.it/de/liefern/1317-xl4015-einstellbarer-cc-cv-abwartswandler-dc-dc-bis-5-a.html,regional,EUR,10.0000
+B,EU,Cooling,KSD301 NC 60 C verify DC rating,1,EUR,1.9800,1.9800,2026-12-13,https://www.androegg.de/shop/2-x-thermoschalter-ksd301-250v-10a-thermostat-60c/,regional,EUR,1.9800
+B,EU,Control,ESP32 Dev Kit C V4 check stock,1,EUR,13.9900,13.9900,2026-12-13,https://www.az-delivery.de/products/esp-32-dev-kit-c-v4,regional,EUR,13.9900
+B,EU,Control,DS18B20 probe 1 m,1,EUR,2.7000,2.7000,2026-12-13,https://www.berrybase.de/ds18b20-ic-digitaler-temperatursensor-wasserdicht/kabellaenge-1-00-m,regional,EUR,2.7000
+B,EU,Control,NTCLE413E2103F102L 10k B3435,3,EUR,1.7255,5.1765,2026-12-13,https://www.digikey.de/de/products/detail/vishay-beyschlag-draloric-bc-components/NTCLE413E2103F102L/2348991,regional,EUR,1.7255
+B,EU,Control,D4184 MOSFET board,1,EUR,3.3000,3.3000,2026-12-13,https://www.vipitec.de/produkt/mosfet-treibermodul-d4184-5-36-v-15-a-400-w-0-20-khz-pwm-40-85-c_06-0007-00001,regional,EUR,3.3000
+B,EU,Control,LM2596S from price check stock,1,EUR,4.9900,4.9900,2026-12-13,https://www.az-delivery.de/collections/stromversorgung,regional,EUR,4.9900
+B,EU,Control,Perfboard 5x7 cm,1,EUR,0.8780,0.8780,2026-12-13,https://megatronica.cc/producto/baquelita-fibra-de-vidrio-perforada-5x7cm-calidad/,EC reference,USD,0.95
+B,EU,Control,KY-012 active buzzer,1,EUR,1.3000,1.3000,2026-12-13,https://www.berrybase.de/ky-012-aktives-buzzer-modul,regional,EUR,1.3000
+B,EU,Control,Resistor assortment,9,EUR,0.1109,0.9981,2026-12-13,https://megatronica.cc/producto/resistencias-de-carbon-1-2w/,EC reference,USD,0.12
+B,EU,Control,Two-colour LED wire and solder,1,EUR,0.6007,0.6007,2026-12-13,../../costs/bom_pequena.csv,allowance,USD,0.65
+B,EU,Power,GSM60A12-P1J 12 V 5 A CE,1,EUR,23.9000,23.9000,2026-12-13,https://www.reichelt.de/de/de/shop/produkt/tischnetzteil_60_w_12_v_5_a_medical-344413,regional,EUR,23.9000
+B,EU,Power,Schuko to C13 1.5 m,1,EUR,2.9900,2.9900,2026-12-13,https://www.reichelt.de/de/de/shop/produkt/netzkabel_schutzkontaktstecker_gew_1_5_m_schw_c13-139380,regional,EUR,2.9900
+B,EU,Power,ZA5073 fused 5 A vehicle adapter,1,EUR,11.7334,11.7334,2026-12-13,https://www.digikey.de/de/products/detail/mpd-memory-protection-devices/ZA5073/221563,regional,EUR,11.7334
+B,EU,Power,PJ-002AH 2.1 mm 5 A,1,EUR,0.7378,0.7378,2026-12-13,https://www.digikey.de/de/products/detail/same-sky-formerly-cui-devices/PJ-002AH/408446,regional,EUR,0.7378
+B,EU,Power,BK/HHC-R fuse holder,2,EUR,7.7707,15.5414,2026-12-13,https://www.digikey.de/de/products/detail/eaton-bussmann-electrical-division/BK-HHC/264863,regional,EUR,7.7707
+B,EU,Power,0287005.L 5 A 32 V blade fuse,2,EUR,0.7140,1.4280,2026-12-13,https://www.digikey.de/de/products/detail/littelfuse-inc/0287005-L/3672097,regional,EUR,0.7140
+B,EU,Power,16 AWG copper pair per m,2,EUR,1.3216,2.6432,2026-12-13,https://www.ajm.ec/shop/category/cable-cables-cobre-gemelos-133,EC reference,USD,1.43
+B,EU,Power,TVS reverse protection cutoff and terminals,1,EUR,5.5453,5.5453,2026-12-13,../../costs/bom_pequena.csv,allowance,USD,6
+B,EU,Enclosure,Hexa eucalyptus plywood 2500x1250x9 sheet,0.14,EUR,61.9800,8.677200,2026-12-13,https://www.leroymerlin.es/productos/tablero-contrachapado-carroceria-hexa-de-eucalipto-2500x1250x9mm-61162301.html,regional,EUR,61.9800
+B,EU,Enclosure,Danopren PR 40 mm per m2,0.20,EUR,6.2900,1.258000,2026-12-13,https://www.leroymerlin.es/productos/10-ud-de-aislante-de-poliestireno-extruido-xps-danosa-danopren-pr-40-2-6x0-6m-espesor-40mm-r-1-2-97179940.html,regional,EUR,6.2900
+B,EU,Enclosure,PE film 0.2 mm per m2,0.20,EUR,0.5453,0.109060,2026-12-13,https://ecuador.generadordeprecios.info/obra_nueva/Aislamientos_e_impermeabilizaciones/Aislamientos_termicos/Suelos_flotantes/NAL050_Aislamiento_termico_de_suelos_flota.html,EC reference,USD,0.59
+B,EU,Enclosure,Sealing tape per m,2,EUR,0.3882,0.7764,2026-12-13,https://ecuador.generadordeprecios.info/obra_nueva/Aislamientos_e_impermeabilizaciones/Aislamientos_termicos/Suelos_flotantes/NAL050_Aislamiento_termico_de_suelos_flota.html,EC reference,USD,0.42
+B,EU,Enclosure,Exterior gloss varnish per litre,0.20,EUR,17.3200,3.464000,2026-12-13,https://www.leroymerlin.es/productos/barniz-de-madera-de-exterior-color-incoloro-para-ventana-puerta-persiana-mobiliario-luxens-brillante-750-ml-base-agua-19383042.html,regional,EUR,17.3200
+B,EU,Enclosure,Wood glue 250 g,1,EUR,6.0600,6.0600,2026-12-13,https://www.leroymerlin.es/productos/cola-blanca-para-madera-en-bote-de-250-g-84405537.html,regional,EUR,6.0600
+B,EU,Enclosure,Stainless hinges 2 inch pair,1,EUR,0.5638,0.5638,2026-12-13,https://herrajesxame.com/producto/bisagra-a-inox-2-par/,EC reference,USD,0.61
+B,EU,Enclosure,40 mm box latch,1,EUR,2.4900,2.4900,2026-12-13,https://www.leroymerlin.es/productos/ferreteria-y-seguridad/accesorios-para-muebles/cerraduras-y-cerrojos-para-muebles/cierre-de-palanca-p.html,regional,EUR,2.4900
+B,EU,Enclosure,3.5x25 round head wood screws 100,1,EUR,6.6600,6.6600,2026-12-13,https://www.leroymerlin.es/productos/spax-tornillo-madera-cabeza-redonda-t-star-torx-t15-wirox-3-5x25-100-pieces-94119815.html,regional,EUR,6.6600
+B,EU,Enclosure,M4x40 four pack,5,EUR,0.6562,3.2810,2026-12-13,https://www.kywi.com.ec/perno-c-cilindrica-metrico-m4x40-4u/p,EC reference,USD,0.71
+B,EU,Enclosure,Locknut and wide washer,20,EUR,0.1109,2.2180,2026-12-13,../../costs/bom_pequena.csv,allowance,USD,0.12
+B,EU,Enclosure,Sewn strap and two stops per m,1,EUR,3.6969,3.6969,2026-12-13,../../costs/bom_pequena.csv,allowance,USD,4
+B,EU,Enclosure,Gasket PU adhesive and spacers per m,1,EUR,2.7726,2.7726,2026-12-13,../../costs/bom_pequena.csv,allowance,USD,3
+B,EU,Enclosure,Rapid PETG kg,0.105,EUR,11.1900,1.1749500,2026-12-13,https://www.3djake.de/filament/petg-schwarz,regional,EUR,11.1900
+B,EU,Enclosure,TPU 95A kg,0.30,EUR,17.9900,5.397000,2026-12-13,https://www.3djake.de/elegoo/tpu-95a-black-4,regional,EUR,17.9900
+B,EU,TOTAL,,,EUR,,179.5347100,2026-12-13,,,,
+B,EU,Alternative,BigDean box of 8,1,EUR,15.33,15.33,2026-12-13,https://www.hygi.de/bigdean-kuehlakku-blau-15x8x2-cm-200-ml-8er-set-hdpe-kunststoff-pd-1050207070,optional,EUR,15.33
+A,EU,Cooling,TEC1-12706 kit 120x100 sink 60x40 block 90 fan paste and fasteners,1,EUR,13.8632,13.8632,2026-12-13,https://electronicsecuador.com/product/kits-de-celda-peltier/,EC reference,USD,15
+A,EU,Cooling,Sunon MF40101V1-1000U-G99 4010 12V,1,EUR,6.6402,6.6402,2026-12-13,https://www.digikey.de/de/products/detail/sunon-fans/MF40101V1-1000U-G99/7927774,regional,EUR,6.6402
+A,EU,Cooling,XL4015 CC CV,1,EUR,10.0000,10.0000,2026-12-13,https://store.mectronica.it/de/liefern/1317-xl4015-einstellbarer-cc-cv-abwartswandler-dc-dc-bis-5-a.html,regional,EUR,10.0000
+A,EU,Cooling,KSD301 NC 60 C verify DC rating,1,EUR,1.9800,1.9800,2026-12-13,https://www.androegg.de/shop/2-x-thermoschalter-ksd301-250v-10a-thermostat-60c/,regional,EUR,1.9800
+A,EU,Control,ESP32 Dev Kit C V4 check stock,1,EUR,13.9900,13.9900,2026-12-13,https://www.az-delivery.de/products/esp-32-dev-kit-c-v4,regional,EUR,13.9900
+A,EU,Control,DS18B20 probe 1 m,1,EUR,2.7000,2.7000,2026-12-13,https://www.berrybase.de/ds18b20-ic-digitaler-temperatursensor-wasserdicht/kabellaenge-1-00-m,regional,EUR,2.7000
+A,EU,Control,NTCLE413E2103F102L 10k B3435,3,EUR,1.7255,5.1765,2026-12-13,https://www.digikey.de/de/products/detail/vishay-beyschlag-draloric-bc-components/NTCLE413E2103F102L/2348991,regional,EUR,1.7255
+A,EU,Control,D4184 MOSFET board,1,EUR,3.3000,3.3000,2026-12-13,https://www.vipitec.de/produkt/mosfet-treibermodul-d4184-5-36-v-15-a-400-w-0-20-khz-pwm-40-85-c_06-0007-00001,regional,EUR,3.3000
+A,EU,Control,LM2596S from price check stock,1,EUR,4.9900,4.9900,2026-12-13,https://www.az-delivery.de/collections/stromversorgung,regional,EUR,4.9900
+A,EU,Control,Perfboard 5x7 cm,1,EUR,0.8780,0.8780,2026-12-13,https://megatronica.cc/producto/baquelita-fibra-de-vidrio-perforada-5x7cm-calidad/,EC reference,USD,0.95
+A,EU,Control,KY-012 active buzzer,1,EUR,1.3000,1.3000,2026-12-13,https://www.berrybase.de/ky-012-aktives-buzzer-modul,regional,EUR,1.3000
+A,EU,Control,Resistor assortment,9,EUR,0.1109,0.9981,2026-12-13,https://megatronica.cc/producto/resistencias-de-carbon-1-2w/,EC reference,USD,0.12
+A,EU,Control,Two-colour LED wire and solder,1,EUR,0.6007,0.6007,2026-12-13,../../costs/bom_grande.csv,allowance,USD,0.65
+A,EU,Power,GSM60A12-P1J 12 V 5 A CE,1,EUR,23.9000,23.9000,2026-12-13,https://www.reichelt.de/de/de/shop/produkt/tischnetzteil_60_w_12_v_5_a_medical-344413,regional,EUR,23.9000
+A,EU,Power,Schuko to C13 1.5 m,1,EUR,2.9900,2.9900,2026-12-13,https://www.reichelt.de/de/de/shop/produkt/netzkabel_schutzkontaktstecker_gew_1_5_m_schw_c13-139380,regional,EUR,2.9900
+A,EU,Power,ZA5073 fused 5 A vehicle adapter,1,EUR,11.7334,11.7334,2026-12-13,https://www.digikey.de/de/products/detail/mpd-memory-protection-devices/ZA5073/221563,regional,EUR,11.7334
+A,EU,Power,PJ-002AH 2.1 mm 5 A,1,EUR,0.7378,0.7378,2026-12-13,https://www.digikey.de/de/products/detail/same-sky-formerly-cui-devices/PJ-002AH/408446,regional,EUR,0.7378
+A,EU,Power,BK/HHC-R fuse holder,2,EUR,7.7707,15.5414,2026-12-13,https://www.digikey.de/de/products/detail/eaton-bussmann-electrical-division/BK-HHC/264863,regional,EUR,7.7707
+A,EU,Power,0287005.L 5 A 32 V blade fuse,2,EUR,0.7140,1.4280,2026-12-13,https://www.digikey.de/de/products/detail/littelfuse-inc/0287005-L/3672097,regional,EUR,0.7140
+A,EU,Power,16 AWG copper pair per m,2,EUR,1.3216,2.6432,2026-12-13,https://www.ajm.ec/shop/category/cable-cables-cobre-gemelos-133,EC reference,USD,1.43
+A,EU,Power,TVS reverse protection cutoff and terminals,1,EUR,5.5453,5.5453,2026-12-13,../../costs/bom_grande.csv,allowance,USD,6
+A,EU,Enclosure,Hexa eucalyptus plywood 2500x1250x9 sheet,0.22,EUR,61.9800,13.635600,2026-12-13,https://www.leroymerlin.es/productos/tablero-contrachapado-carroceria-hexa-de-eucalipto-2500x1250x9mm-61162301.html,regional,EUR,61.9800
+A,EU,Enclosure,Danopren PR 40 mm per m2,0.44,EUR,6.2900,2.767600,2026-12-13,https://www.leroymerlin.es/productos/10-ud-de-aislante-de-poliestireno-extruido-xps-danosa-danopren-pr-40-2-6x0-6m-espesor-40mm-r-1-2-97179940.html,regional,EUR,6.2900
+A,EU,Enclosure,PE film 0.2 mm per m2,0.45,EUR,0.5453,0.245385,2026-12-13,https://ecuador.generadordeprecios.info/obra_nueva/Aislamientos_e_impermeabilizaciones/Aislamientos_termicos/Suelos_flotantes/NAL050_Aislamiento_termico_de_suelos_flota.html,EC reference,USD,0.59
+A,EU,Enclosure,Sealing tape per m,4,EUR,0.3882,1.5528,2026-12-13,https://ecuador.generadordeprecios.info/obra_nueva/Aislamientos_e_impermeabilizaciones/Aislamientos_termicos/Suelos_flotantes/NAL050_Aislamiento_termico_de_suelos_flota.html,EC reference,USD,0.42
+A,EU,Enclosure,Exterior gloss varnish per litre,0.35,EUR,17.3200,6.062000,2026-12-13,https://www.leroymerlin.es/productos/barniz-de-madera-de-exterior-color-incoloro-para-ventana-puerta-persiana-mobiliario-luxens-brillante-750-ml-base-agua-19383042.html,regional,EUR,17.3200
+A,EU,Enclosure,Wood glue 250 g,1,EUR,6.0600,6.0600,2026-12-13,https://www.leroymerlin.es/productos/cola-blanca-para-madera-en-bote-de-250-g-84405537.html,regional,EUR,6.0600
+A,EU,Enclosure,Stainless hinges 2 inch pair,1,EUR,0.5638,0.5638,2026-12-13,https://herrajesxame.com/producto/bisagra-a-inox-2-par/,EC reference,USD,0.61
+A,EU,Enclosure,40 mm box latch,1,EUR,2.4900,2.4900,2026-12-13,https://www.leroymerlin.es/productos/ferreteria-y-seguridad/accesorios-para-muebles/cerraduras-y-cerrojos-para-muebles/cierre-de-palanca-p.html,regional,EUR,2.4900
+A,EU,Enclosure,3.5x25 round head wood screws 100,1,EUR,6.6600,6.6600,2026-12-13,https://www.leroymerlin.es/productos/spax-tornillo-madera-cabeza-redonda-t-star-torx-t15-wirox-3-5x25-100-pieces-94119815.html,regional,EUR,6.6600
+A,EU,Enclosure,M4x40 four pack,4,EUR,0.6562,2.6248,2026-12-13,https://www.kywi.com.ec/perno-c-cilindrica-metrico-m4x40-4u/p,EC reference,USD,0.71
+A,EU,Enclosure,Locknut and wide washer,20,EUR,0.1109,2.2180,2026-12-13,../../costs/bom_grande.csv,allowance,USD,0.12
+A,EU,Enclosure,Sewn strap and two stops per m,1.25,EUR,3.6969,4.621125,2026-12-13,../../costs/bom_grande.csv,allowance,USD,4
+A,EU,Enclosure,Gasket PU adhesive and spacers per m,1.5,EUR,2.7726,4.15890,2026-12-13,../../costs/bom_grande.csv,allowance,USD,3
+A,EU,Enclosure,Rapid PETG kg,0.51,EUR,11.1900,5.706900,2026-12-13,https://www.3djake.de/filament/petg-schwarz,regional,EUR,11.1900
+A,EU,Enclosure,TPU 95A kg,0.30,EUR,17.9900,5.397000,2026-12-13,https://www.3djake.de/elegoo/tpu-95a-black-4,regional,EUR,17.9900
+A,EU,Enclosure,savENRG OM05P-5X6-100V box of 50,0.04,EUR,184.8429,7.393716,2026-12-13,https://savenrg-pcm-pouch.com/products/savenrg-cool-packs,US import,USD,200
+A,EU,Enclosure,M4x50 bridge bolts,4,EUR,0.3235,1.2940,2026-12-13,../../costs/bom_grande.csv,allowance,USD,0.35
+A,EU,TOTAL,,,EUR,,204.387426,2026-12-13,,,,
+A,EU,Alternative,BigDean box of 8,1,EUR,15.33,15.33,2026-12-13,https://www.hygi.de/bigdean-kuehlakku-blau-15x8x2-cm-200-ml-8er-set-hdpe-kunststoff-pd-1050207070,optional,EUR,15.33

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#202931">
+<title>Enfriador de medicamentos Peltier · Luis Viera</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="css/site.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module" src="js/site.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img src="icon.svg" alt="">Peltier</a>
+<nav id="links"><a href="#parts">Piezas 3D|3D Parts</a><a href="#temps">Temperaturas|Temperatures</a><a href="#cost">Costos|Costs</a><a href="#plans">Planos|Plans</a><a href="#control">Control</a></nav>
+<div class="langs"><button id="es" aria-pressed="true">ES</button><button id="en" aria-pressed="false">EN</button></div>
+<button id="menu" aria-controls="links" aria-expanded="false" aria-label="Menú" data-i="menu"></button>
+</div></header>
+<main id="top">
+<div class="hero"><div class="wrap split">
+<div><small class="tag">Hardware abierto · v4|Open hardware · v4</small>
+<h1><span>Enfriador de|Peltier</span> <em>medicamentos|medicine cooler</em></h1>
+<p>Construye un enfriador portátil con tecnología Peltier y control desde tu celular. Incluye planos, piezas 3D y una guía de armado paso a paso.|Build a portable Peltier cooler you can control from your phone. Includes plans, 3D parts and a step-by-step assembly guide.</p>
+<a class="btn primary" data-i="download" href="https://github.com/luisviera6-BT/enfriador-medicamentos-peltier/archive/refs/heads/main.zip">Descargar kit completo gratis (.zip)|Download Free Complete Kit (.zip)</a>
+<div class="note" data-i="shield">Prototipo de banco con agua. Sin certificación médica.|Water-only bench prototype. No medical certification.</div>
+</div>
+<figure><img src="assets/cooler.svg" alt="Peltier B · 298 × 198 × 208 mm"><figcaption>Versión B · Compacta|Version B · Compact</figcaption></figure>
+</div></div>
+<section id="parts" class="wrap">
+<div class="heading"><h2 data-i="cube">Piezas imprimibles en 3D|3D printable parts</h2><a class="btn" data-i="download" href="assets/enfriador-peltier-stl-pack.zip" download>Descargar las 13 piezas 3D (.zip)|Download All 13 3D Parts (.zip)</a></div>
+<div class="card viewer">
+<div class="stage"><div id="surface"></div>
+<div class="tools"><button id="wire" data-i="mesh" aria-pressed="false">Malla|Wireframe</button><button data-i="reset" id="reset">Restablecer|Reset</button></div>
+<span id="counter"></span><span class="hint">Arrastra para girar · Pellizca o usa la rueda para acercar|Drag to rotate · Pinch or scroll to zoom</span></div>
+<div class="pane"><label for="part">Selecciona una pieza|Choose a part</label><select id="part"></select><dl id="spec"></dl>
+<a id="stl" class="btn primary" data-i="download" download>Descargar pieza (.stl)|Download part (.stl)</a></div>
+</div></section>
+<section class="wrap" id="temps">
+<h2 data-i="temp">Temperaturas de referencia|Reference temperatures</h2>
+<p>Elige un ejemplo para comparar rangos en ensayos con agua. Esta guía no envía órdenes al equipo.|Choose an example to compare ranges for water tests. This guide sends no commands to the cooler.</p>
+<div class="card pair"><div id="presets"></div><div class="pane" aria-live="polite"><small id="med"></small><strong id="range"></strong><p id="advice"></p><p id="packs"></p>
+<div class="note" data-i="shield">Solo agua. Nunca uses este prototipo con medicamentos, vacunas ni muestras. Consulta la etiqueta o el protocolo del laboratorio.|Water only. Never use this prototype with medicines, vaccines or specimens. Check the label or laboratory protocol.</div>
+</div></div></section>
+<section class="wrap" id="cost">
+<h2 data-i="cost">Materiales y costos|Materials and costs</h2>
+<div class="card pair"><div class="pane">
+<div class="choices"><button id="B">B · Compacta|B · Compact</button><button id="A">A · Grande|A · Large</button></div>
+<p id="dimensions"></p>
+<label class="check"><input type="checkbox" id="usb"> USB-C PD (+USD 21.34)</label>
+<strong id="total" aria-live="polite"></strong><div id="budget"></div>
+<p>Estimación por unidad en Ecuador con materiales prorrateados. Comprar paquetes completos cuesta más. No incluye batería.|Ecuador estimate per unit using prorated materials. Full packs cost more. Battery excluded.</p>
+<label for="region">Guía de compras y cortes|Shopping and cutting guide</label>
+<select id="region"><option value="latam">LATAM / Ecuador</option><option value="us-ca">EE. UU. y Canadá|US and Canada</option><option value="eu">Unión Europea|European Union</option></select>
+<p id="wood"></p><a id="guide" target="_blank" rel="noopener">Leer guía regional ↗|Read regional guide ↗</a>
+</div><div class="pane"><h3>Desglose por componente|Itemized costs</h3><div id="items"></div><a id="csv" download>Descargar lista (.csv)|Download list (.csv)</a></div></div></section>
+<section class="wrap" id="plans">
+<h2 data-i="plans">Planos y análisis de esfuerzos|Plans and stress analysis</h2>
+<p>Ambas versiones fallan en los cálculos de caída de 0,8 m y bisagra bloqueada. No transportar cargas. El rendimiento térmico simulado sigue pendiente de validación física.|Both versions fail the 0.8 m drop and jammed-hinge calculations. Do not transport loads. Simulated thermal performance still awaits physical validation.</p>
+<div class="choices" id="groups"></div><div id="gallery"></div>
+<div class="choices">
+<a class="btn" data-i="download" download href="hardware/planos/planos_enfriador_3d.pdf">Planos B (.pdf)|Plans B (.pdf)</a>
+<a class="btn" data-i="download" download href="hardware/planos/planos_grande.pdf">Planos A (.pdf)|Plans A (.pdf)</a>
+<a class="btn" data-i="download" download href="docs/informe_verificacion_esfuerzos.pdf">Informe de von Mises (.pdf)|Von Mises report (.pdf)</a>
+</div></section>
+<section class="wrap" id="control"><h2 data-i="phone">Control desde el celular|Phone control</h2>
+<p>El equipo no tiene pantalla. Si ya armaste el prototipo, conecta el ESP32 por Bluetooth de baja energía o Wi-Fi para ver las lecturas y cambiar el modo.|The cooler has no display. Once assembled, connect to the ESP32 over Bluetooth Low Energy or Wi-Fi to see readings and change modes.</p>
+<a class="btn primary" href="controller.html">Abrir app de control para celular (BLE / Wi-Fi)|Open Phone Control App (BLE / Wi-Fi)</a></section>
+</main>
+<footer><div class="wrap bar">© 2026 Luis Viera <a href="LICENSE">Licencia MIT|MIT License</a><a href="https://github.com/luisviera6-BT/enfriador-medicamentos-peltier">GitHub ↗</a></div></footer>
+<dialog><div class="choices"><button id="zoom">Ampliar|Zoom in</button><button id="close">Cerrar ×|Close ×</button></div><div class="scroll"><img alt=""></div></dialog>
+</body></html>

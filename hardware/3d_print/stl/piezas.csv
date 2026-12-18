@@ -1,0 +1,14 @@
+pieza,cantidad,material,x_mm,y_mm,z_mm,gramos_lote,horas_lote
+panal_entrada,1,PETG,100,100,2,11.2,0.8
+panal_escape,2,PETG,40,100,2,9.46,0.68
+nicho_12v,1,PETG,44,28,12,6.37,0.45
+bandeja_viales,1,PETG,122,88,9,55.33,3.95
+puno_asa,1,TPU,92,32,10,24.05,1.72
+junta_bloque_frio,1,TPU,72,52,2,2.76,0.2
+esquinero,8,TPU,36,36,36,103.76,7.41
+pata,4,TPU,40,40,20,154.88,11.06
+bandeja_pasiva,1,PETG,122,64,9,33.39,2.38
+rack_grande_13x75,1,PETG,148,124,50,179.81,12.84
+rack_grande_13x100,1,PETG,148,124,75,249.19,17.8
+guia_tabique,2,PETG,138,9,5,8.76,0.63
+separador_gel,4,PETG,80,20,2,9.55,0.68

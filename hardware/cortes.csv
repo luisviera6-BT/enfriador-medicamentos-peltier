@@ -1,0 +1,13 @@
+capa,nombre,cantidad,largo_mm,ancho_mm,espesor_mm,mecanizado_mm
+P01,Piso y tapa,2,298,198,9,[]
+P02,Frente,1,298,190,9,"[(230, 49, 40, 100), (226, 10, 44, 28), (65, 56, 4.5), (65, 134, 4.5), (185, 56, 4.5), (185, 134, 4.5)]"
+P03,Trasera,1,298,190,9,"[(230, 49, 40, 100)]"
+P04,Izquierda,1,180,190,9,[]
+P05,Derecha,1,180,190,9,"[(40, 45, 100, 100)]"
+P06,Marco térmico,1,180,190,9,"[(58, 73, 64, 44)]"
+P07,Puente cinturón,2,56,102,9,"[(28, 12, 4.5), (28, 90, 4.5)]"
+P08,Calce puente,4,56,24,9,"[(28, 12, 4.5)]"
+P09,Refuerzo interior,2,56,102,9,"[(28, 12, 4.5), (28, 90, 4.5)]"
+P10,Listón piso,2,180,18,9,[]
+P11,Respaldo bisagra,2,60,25,9,[]
+P12,Respaldo cierre,1,48,24,9,[]

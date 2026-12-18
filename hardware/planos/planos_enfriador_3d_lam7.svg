@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 1260 891">
+<defs><pattern id="veta" patternUnits="userSpaceOnUse" width="150" height="28"><rect width="150" height="28" fill="#f3d9ae"/><path d="M0 6 Q38 1 75 6 T150 6 M0 19 Q40 23 75 19 T150 19" stroke="#e5c697" fill="none"/></pattern>
+<pattern id="xps" patternUnits="userSpaceOnUse" width="10" height="10"><rect width="10" height="10" fill="#fff1ad"/><circle cx="5" cy="5" r="1" fill="#bfac60"/></pattern></defs>
+<g transform="translate(63 10) scale(.9)">
+<polygon points="-53.33 962.22 1313.33 962.22 1313.33 5.56 -53.33 5.56" fill="none" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="-36.67 945.56 1296.67 945.56 1296.67 22.22 -36.67 22.22" fill="none" stroke="#000000" stroke-width="2.3" stroke-linejoin="round"/>
+<polyline points="763.33 912.22 1296.67 912.22" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="763.33 878.89 1296.67 878.89" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="763.33 845.56 1296.67 845.56" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="763.33 812.22 1296.67 812.22" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="763.33 945.56 763.33 812.22" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="1096.67 945.56 1096.67 878.89" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="1196.67 945.56 1196.67 912.22" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="773.33" y="832.86" font-family="DejaVu Sans" font-weight="700" font-size="11.33" fill="black">07    Reserva pasiva   /   opción de banco</text>
+<text x="773.33" y="865.72" font-family="DejaVu Sans" font-weight="400" font-size="10.00" fill="black">Enfriador Peltier abierto   ·   V4   /   PEQUEÑA</text>
+<text x="773.33" y="899.06" font-family="DejaVu Sans" font-weight="700" font-size="10.00" fill="black">SEDEMI     /     Luis Viera     ·     LV</text>
+<text x="773.33" y="932.04" font-family="DejaVu Sans" font-weight="400" font-size="9.00" fill="black">Licencia MIT   ·   Cotas en mm   ·   A3</text>
+<text x="1103.33" y="898.65" font-family="DejaVu Sans" font-weight="400" font-size="8.83" fill="black">Escala   0,9:1 · detalle 4,5:1</text>
+<text x="1103.33" y="932.04" font-family="DejaVu Sans" font-weight="400" font-size="9.00" fill="black">2026-12</text>
+<text x="1203.33" y="932.39" font-family="DejaVu Sans" font-weight="700" font-size="10.00" fill="black">Lámina 7/7</text>
+<text x="32" y="84" font-family="DejaVu Sans" font-weight="700" font-size="26.97" fill="black">07    Reserva pasiva   /   opción de banco</text>
+<text x="1080" y="82" font-family="DejaVu Sans" font-weight="700" font-size="18.27" fill="black">PEQUEÑA</text>
+<polyline points="32 105 1228 105" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="-13.33 843.89 9.67 843.89 9.67 860.89 -13.33 860.89" fill="url(#veta)" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="18.67" y="858.89" font-family="DejaVu Sans" font-weight="400" font-size="12.18" fill="black">Contrachapado</text>
+<polygon points="193.33 843.89 216.33 843.89 216.33 860.89 193.33 860.89" fill="url(#xps)" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="225.33" y="858.89" font-family="DejaVu Sans" font-weight="400" font-size="12.18" fill="black">XPS</text>
+<polygon points="336.67 843.89 359.67 843.89 359.67 860.89 336.67 860.89" fill="#94cbdc" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="368.67" y="858.89" font-family="DejaVu Sans" font-weight="400" font-size="12.18" fill="black">PETG</text>
+<polygon points="623.33 843.89 646.33 843.89 646.33 860.89 623.33 860.89" fill="#ffa456" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="655.33" y="858.89" font-family="DejaVu Sans" font-weight="400" font-size="12.18" fill="black">TPU</text>
+<polygon points="-13.33 897.22 9.67 897.22 9.67 914.22 -13.33 914.22" fill="#e0e4e9" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="18.67" y="912.22" font-family="DejaVu Sans" font-weight="400" font-size="12.18" fill="black">Aluminio</text>
+<polygon points="193.33 897.22 216.33 897.22 216.33 914.22 193.33 914.22" fill="#c0b8db" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="225.33" y="912.22" font-family="DejaVu Sans" font-weight="400" font-size="12.18" fill="black">TEC</text>
+<polygon points="336.67 897.22 359.67 897.22 359.67 914.22 336.67 914.22" fill="#969ba2" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="368.67" y="912.22" font-family="DejaVu Sans" font-weight="400" font-size="12.18" fill="black">Disipador / ventilador</text>
+<polygon points="623.33 897.22 646.33 897.22 646.33 914.22 623.33 914.22" fill="#eaf8ff" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="655.33" y="912.22" font-family="DejaVu Sans" font-weight="400" font-size="12.18" fill="black">Aire</text>
+<text x="60" y="152" font-family="DejaVu Sans" font-weight="700" font-size="18.27" fill="black">Planta   •   frente abajo   /   cotas de caja</text>
+<polygon points="60 192 618 192 618 642 60 642" fill="url(#xps)" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="117 267 537 267 537 567 117 567" fill="#ffffff" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="87 543 567 543 567 612 87 612" fill="#bcdcff" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="87 222 567 222 567 291 87 291" fill="#bcdcff" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="120 516 534 516 534 543 120 543" fill="#94cbdc" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="120 291 534 291 534 318 120 318" fill="#94cbdc" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="117 522.9 537 522.9 537 534.9 117 534.9" fill="url(#xps)" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="117 299.1 537 299.1 537 311.1 117 311.1" fill="url(#xps)" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="558 327 618 327 618 507 558 507" fill="#e0e4e9" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="180 535.8 612 535.8 612 545.4 180 545.4" fill="#e0e4e9" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="180 288.6 612 288.6 612 298.2 180 298.2" fill="#e0e4e9" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="564 507 612 507 612 535.8 564 535.8" fill="#e0e4e9" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="564 298.2 612 298.2 612 327 564 327" fill="#e0e4e9" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="126 321 492 321 492 513 126 513" fill="#94cbdc" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="141 412.5 477 412.5 477 421.5 141 421.5" fill="#ffffff" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="214.5 465 213.72 457.1 211.42 449.5 207.67 442.5 202.64 436.36 196.5 431.33 189.5 427.58 181.9 425.28 174 424.5 166.1 425.28 158.5 427.58 151.5 431.33 145.36 436.36 140.33 442.5 136.58 449.5 134.28 457.1 133.5 465 134.28 472.9 136.58 480.5 140.33 487.5 145.36 493.64 151.5 498.67 158.5 502.42 166.1 504.72 174 505.5 181.9 504.72 189.5 502.42 196.5 498.67 202.64 493.64 207.67 487.5 211.42 480.5 213.72 472.9" fill="#ffffff" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="214.5 369 213.72 361.1 211.42 353.5 207.67 346.5 202.64 340.36 196.5 335.33 189.5 331.58 181.9 329.28 174 328.5 166.1 329.28 158.5 331.58 151.5 335.33 145.36 340.36 140.33 346.5 136.58 353.5 134.28 361.1 133.5 369 134.28 376.9 136.58 384.5 140.33 391.5 145.36 397.64 151.5 402.67 158.5 406.42 166.1 408.72 174 409.5 181.9 408.72 189.5 406.42 196.5 402.67 202.64 397.64 207.67 391.5 211.42 384.5 213.72 376.9" fill="#ffffff" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="304.5 465 303.72 457.1 301.42 449.5 297.67 442.5 292.64 436.36 286.5 431.33 279.5 427.58 271.9 425.28 264 424.5 256.1 425.28 248.5 427.58 241.5 431.33 235.36 436.36 230.33 442.5 226.58 449.5 224.28 457.1 223.5 465 224.28 472.9 226.58 480.5 230.33 487.5 235.36 493.64 241.5 498.67 248.5 502.42 256.1 504.72 264 505.5 271.9 504.72 279.5 502.42 286.5 498.67 292.64 493.64 297.67 487.5 301.42 480.5 303.72 472.9" fill="#ffffff" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="304.5 369 303.72 361.1 301.42 353.5 297.67 346.5 292.64 340.36 286.5 335.33 279.5 331.58 271.9 329.28 264 328.5 256.1 329.28 248.5 331.58 241.5 335.33 235.36 340.36 230.33 346.5 226.58 353.5 224.28 361.1 223.5 369 224.28 376.9 226.58 384.5 230.33 391.5 235.36 397.64 241.5 402.67 248.5 406.42 256.1 408.72 264 409.5 271.9 408.72 279.5 406.42 286.5 402.67 292.64 397.64 297.67 391.5 301.42 384.5 303.72 376.9" fill="#ffffff" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="394.5 465 393.72 457.1 391.42 449.5 387.67 442.5 382.64 436.36 376.5 431.33 369.5 427.58 361.9 425.28 354 424.5 346.1 425.28 338.5 427.58 331.5 431.33 325.36 436.36 320.33 442.5 316.58 449.5 314.28 457.1 313.5 465 314.28 472.9 316.58 480.5 320.33 487.5 325.36 493.64 331.5 498.67 338.5 502.42 346.1 504.72 354 505.5 361.9 504.72 369.5 502.42 376.5 498.67 382.64 493.64 387.67 487.5 391.42 480.5 393.72 472.9" fill="#ffffff" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="394.5 369 393.72 361.1 391.42 353.5 387.67 346.5 382.64 340.36 376.5 335.33 369.5 331.58 361.9 329.28 354 328.5 346.1 329.28 338.5 331.58 331.5 335.33 325.36 340.36 320.33 346.5 316.58 353.5 314.28 361.1 313.5 369 314.28 376.9 316.58 384.5 320.33 391.5 325.36 397.64 331.5 402.67 338.5 406.42 346.1 408.72 354 409.5 361.9 408.72 369.5 406.42 376.5 402.67 382.64 397.64 387.67 391.5 391.42 384.5 393.72 376.9" fill="#ffffff" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="484.5 465 483.72 457.1 481.42 449.5 477.67 442.5 472.64 436.36 466.5 431.33 459.5 427.58 451.9 425.28 444 424.5 436.1 425.28 428.5 427.58 421.5 431.33 415.36 436.36 410.33 442.5 406.58 449.5 404.28 457.1 403.5 465 404.28 472.9 406.58 480.5 410.33 487.5 415.36 493.64 421.5 498.67 428.5 502.42 436.1 504.72 444 505.5 451.9 504.72 459.5 502.42 466.5 498.67 472.64 493.64 477.67 487.5 481.42 480.5 483.72 472.9" fill="#ffffff" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="484.5 369 483.72 361.1 481.42 353.5 477.67 346.5 472.64 340.36 466.5 335.33 459.5 331.58 451.9 329.28 444 328.5 436.1 329.28 428.5 331.58 421.5 335.33 415.36 340.36 410.33 346.5 406.58 353.5 404.28 361.1 403.5 369 404.28 376.9 406.58 384.5 410.33 391.5 415.36 397.64 421.5 402.67 428.5 406.42 436.1 408.72 444 409.5 451.9 408.72 459.5 406.42 466.5 402.67 472.64 397.64 477.67 391.5 481.42 384.5 483.72 376.9" fill="#ffffff" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="87 670 567 670" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="82 675 92 665" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="562 675 572 665" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="312" y="662" font-family="DejaVu Sans" font-weight="700" font-size="14.79" fill="black">160</text>
+<polyline points="76 312 76 522" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="71 317 81 307" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="71 527 81 517" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="84" y="409" font-family="DejaVu Sans" font-weight="700" font-size="14.79" fill="black">70</text>
+<text x="190" y="261" font-family="DejaVu Sans" font-weight="700" font-size="15.66" fill="black">PCM  +5 °C    /    100 g</text>
+<text x="190" y="584" font-family="DejaVu Sans" font-weight="700" font-size="15.66" fill="black">PCM  +5 °C    /    100 g</text>
+<text x="663" y="154" font-family="DejaVu Sans" font-weight="700" font-size="20.01" fill="black">Dos alojamientos en XPS y piso</text>
+<text x="663" y="192" font-family="DejaVu Sans" font-weight="400" font-size="14.79" fill="black">X 39–199   •   Z 29–159   •   160 × 23 × 130</text>
+<text x="663" y="224" font-family="DejaVu Sans" font-weight="400" font-size="14.79" fill="black">Y 34–57 y 141–164. Forrar con PE de 0,2.</text>
+<text x="663" y="256" font-family="DejaVu Sans" font-weight="400" font-size="14.79" fill="black">Canal U en X 50, Y 57 y 132, Z 49 sobre PE.</text>
+<text x="663" y="288" font-family="DejaVu Sans" font-weight="400" font-size="14.79" fill="black">Dos guías PETG 138 × 9 × 5 con luz de 5.</text>
+<text x="663" y="320" font-family="DejaVu Sans" font-weight="400" font-size="14.79" fill="black">Tabiques XPS de 4 con PE, hasta la tapa.</text>
+<text x="663" y="352" font-family="DejaVu Sans" font-weight="400" font-size="14.79" fill="black">Bandeja PETG 122 × 64 × 9 en X 52, Y 67.</text>
+<text x="663" y="384" font-family="DejaVu Sans" font-weight="400" font-size="14.79" fill="black">Ocho pasos Ø27, ejes a 30 × 32.</text>
+<text x="668" y="440" font-family="DejaVu Sans" font-weight="700" font-size="17.40" fill="black">Sección del canal   /   detalle Y–Z</text>
+<polygon points="687 591 822 591 822 606 687 606" fill="#94cbdc" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="687 531 717 531 717 591 687 591" fill="#94cbdc" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="792 531 822 531 822 591 792 591" fill="#94cbdc" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="724 482 784 482 784 591 724 591" fill="url(#xps)" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="717 472 792 472" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="712 477 722 467" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="787 477 797 467" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="749.5" y="464" font-family="DejaVu Sans" font-weight="700" font-size="14.79" fill="black">5</text>
+<polyline points="687 640 822 640" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="682 645 692 635" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="817 645 827 635" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="749.5" y="632" font-family="DejaVu Sans" font-weight="700" font-size="14.79" fill="black">9</text>
+<text x="865" y="513" font-family="DejaVu Sans" font-weight="700" font-size="15.66" fill="black">Alas de 4   /   base de 1</text>
+<text x="865" y="553" font-family="DejaVu Sans" font-weight="400" font-size="14.79" fill="black">XPS centrado y sellado</text>
+<text x="865" y="588" font-family="DejaVu Sans" font-weight="400" font-size="14.79" fill="black">Fijar también los extremos.</text>
+<polyline points="55 685 1200 685" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="60" y="720" font-family="DejaVu Sans" font-weight="700" font-size="15.66" fill="black">Gris   /   dos placas dobles de Al 144 × 60 × 3,2 en Z 74 y calces 16 × 30 × 9,6 al bloque frío.</text>
+<text x="60" y="754" font-family="DejaVu Sans" font-weight="400" font-size="14.79" fill="black">Ajustar el respaldo a la bolsa sólida. Sin contacto con viales. Para gel omitir el metal y rellenar con XPS.</text>
+<text x="60" y="785" font-family="DejaVu Sans" font-weight="400" font-size="14.79" fill="black">Ver guía de armado. Medir el espesor real y la temperatura de cada vial antes de aceptar el diseño.</text>
+</g></svg>

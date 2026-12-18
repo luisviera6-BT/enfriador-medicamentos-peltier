@@ -1,0 +1,10 @@
+# Ensayo de banco de 60 minutos
+
+**Solo agua.** Objetivo inicial de comparación con el [modelo](../simulation/simulacion.py). No acredita aptitud sanitaria.
+
+1. Completar las [pruebas de protección](control-y-seguridad.md). Identificar revisión, instrumentos, certificados, incertidumbres y condiciones. Preparar una copia de la [plantilla](../tests/plantilla_ensayo_60min.csv) por corrida.
+2. Estabilizar caja y 220 mL de agua a 30 °C con ambiente a 30 °C. Instalar referencias autónomas calibradas en centro y borde próximo al bloque. Añadir sondas superficiales para las caras frías sin interrumpir contactos. Registrar ubicación y masa del recipiente.
+3. Cerrar tapa, seleccionar casa, iniciar registro y alimentar, conectar y seleccionar MEDICINAS_2_8C en minuto cero. Capturar al menos cada segundo en registrador externo. Anotar en la plantilla cada minuto de 0 a 60 inclusive y conservar datos crudos, máximos, mínimos, alarmas y tiempos de transición. Medir tensión y corriente con canales adecuados sin unir retornos de medida. No abrir la tapa.
+4. Abortar por fallo de sensor, pérdida de registro, ventilación deficiente, calor anormal, fuga, bloqueo o lectura inferior a 2 °C. Registrar instante y causa. Una alarma alta inicial es esperable. Mantener supervisión hasta el enfriamiento de los disipadores.
+5. Calcular descenso a 60 minutos, primer ingreso, tiempo continuo dentro de banda, diferencia centro-borde, energía integrada y error frente al modelo. Marcar ingreso si ambas referencias con su incertidumbre están entre 2 y 8 °C. Registrar como incumplimiento cualquier salida posterior o ausencia de ingreso. Separar el tiempo de preenfriamiento del de conservación.
+6. Repetir tres veces por condición. Probar después la entrada vehicular en banco a 12,0 y 14,4 V y el paquete autónomo con igual carga. Para comparar, llamar a simular con la tensión medida dentro del dominio. Evaluar por separado carga preenfriada, ambiente alto y bajo, aperturas, interrupciones y duración total de ruta. Documentar cualquier tramo sin datos como desconocido.

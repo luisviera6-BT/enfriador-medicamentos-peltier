@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="730" viewBox="0 0 1200 730">
+<title>V4 · Alimentación y control con opción USB-C</title>
+<desc>El jack protegido y el reductor PD llegan a dos diodos ideales. El bus común alimenta auxiliares y la rama conmutada del TEC.</desc>
+<style>
+text{font:17px 'DejaVu Sans',sans-serif;fill:#153546;text-anchor:middle}
+.h{font-size:21px;font-weight:bold}.note{text-anchor:start}.box{fill:#edf4fa;stroke:#336184}
+rect,path{stroke-width:2.5;stroke-linejoin:round}
+path{fill:none;stroke:#153546}.pd{fill:#ddf6ef;stroke:#137464}
+</style>
+<rect width="1200" height="730" fill="white"/>
+<text class="h note" x="40" y="45">V4   /   Alimentación nominal de 12 V   •   Opción USB-C en verde</text>
+<path d="M280 123H340 M650 123H805V177H865 M280 280H340 M650 280H805V235H865 M1000 310V362H185V415 M580 362V415 M1000 362V415"/>
+<rect class="box" x="40" y="80" width="240" height="86" rx="9"/>
+<text x="160" y="115" class="h">Jack de 12 V</text>
+<text x="160" y="145">Fuente o auto con F 5 A</text>
+<rect class="box" x="340" y="80" width="310" height="86" rx="9"/>
+<text x="495" y="115">F 5 A · polaridad · TVS</text>
+<text x="495" y="145">Corte físico a 11,8 V</text>
+<rect class="pd" x="40" y="221" width="240" height="118" rx="9"/>
+<text class="h" x="160" y="256">USB-C · HUSB238</text>
+<text x="160" y="286">Contrato 20 V / 3 A</text>
+<text x="160" y="313">F PD 3 A CC en V+</text>
+<rect class="pd" x="340" y="221" width="310" height="118" rx="9"/>
+<text class="h" x="495" y="256">XL4015 adicional</text>
+<text x="495" y="286">20 V → 12,5 V · límite 3 A</text>
+<text x="495" y="313">Validar PD antes de habilitar</text>
+<text x="750" y="110">VIN1</text><text x="750" y="267">VIN2</text>
+<rect class="pd" x="865" y="102" width="270" height="208" rx="9"/>
+<text class="h" x="1000" y="142">Pololu 5398</text>
+<path d="M865 177H930L955 177 M955 162L980 177L955 192Z M980 162V192 M980 177H1050V235H980 M980 220V250 M955 220L980 235L955 250Z M955 235H865 M1050 208H1095V287H1000V310"/>
+<text x="987" y="271">OR ideal · VOUT</text>
+<circle cx="580" cy="362" r="5" fill="#153546"/>
+<text x="380" y="398">Bus protegido de 12 V</text>
+<text x="790" y="398">GPIO36 · divisor 51 kΩ / 10 kΩ</text>
+<rect class="box" x="40" y="415" width="290" height="106" rx="9"/>
+<text class="h" x="185" y="455">Ventilación</text>
+<text x="185" y="488">Dos ventiladores continuos</text>
+<rect class="box" x="403" y="415" width="354" height="106" rx="9"/>
+<text class="h" x="580" y="455">LM2596 → 5 V</text>
+<text x="580" y="488">ESP32 · sondas · LED · alarma</text>
+<rect class="box" x="833" y="415" width="334" height="106" rx="9"/>
+<text class="h" x="1000" y="448">NC 60 °C en positivo</text>
+<text x="1000" y="477">XL4015 base → TEC a 3 A</text>
+<text x="1000" y="503">D4184 en retorno de entrada</text>
+<path d="M580 521V560H1000V521" stroke-dasharray="7 5"/>
+<text x="790" y="587">GPIO25 · permiso optoaislado</text>
+<path d="M40 612H1160"/>
+<text class="note" x="40" y="645">Retornos en estrella. Mantener aislado el circuito de salida del regulador del TEC. Sin enlace de datos USB.</text>
+<text class="note" x="40" y="677">Base sin opción PD ni OR · conectar la salida protegida del jack directamente al bus.</text>
+<text class="note" x="40" y="709">Banco supervisado · verificar tensión, polaridad y ausencia de retorno antes de conectar las cargas.</text>
+</svg>

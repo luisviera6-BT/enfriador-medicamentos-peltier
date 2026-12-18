@@ -1,0 +1,25 @@
+version,tablero,capa,nombre,cantidad,largo_mm,ancho_mm,espesor_mm,mecanizado_mm
+B,9mm,P01,Piso y tapa,2,298,198,9,[]
+B,9mm,P02,Frente,1,298,190,9,"[(230, 49, 40, 100), (226, 10, 44, 28), (65, 56, 4.5), (65, 134, 4.5), (185, 56, 4.5), (185, 134, 4.5)]"
+B,9mm,P03,Trasera,1,298,190,9,"[(230, 49, 40, 100)]"
+B,9mm,P04,Izquierda,1,180,190,9,[]
+B,9mm,P05,Derecha,1,180,190,9,"[(40, 45, 100, 100)]"
+B,9mm,P06,Marco térmico,1,180,190,9,"[(58, 73, 64, 44)]"
+B,9mm,P07,Puente cinturón,2,56,102,9,"[(28, 12, 4.5), (28, 90, 4.5)]"
+B,9mm,P08,Calce puente,4,56,24,9,"[(28, 12, 4.5)]"
+B,9mm,P09,Refuerzo interior,2,56,102,9,"[(28, 12, 4.5), (28, 90, 4.5)]"
+B,9mm,P10,Listón piso,2,180,18,9,[]
+B,9mm,P11,Respaldo bisagra,2,60,25,9,[]
+B,9mm,P12,Respaldo cierre,1,48,24,9,[]
+A,9mm,P01,Piso y tapa,2,338,292,9,[]
+A,9mm,P02,Frente,1,338,210,9,"[(270, 55, 40, 100), (266, 10, 44, 28), (63, 66, 4.5), (63, 144, 4.5), (202, 66, 4.5), (202, 144, 4.5)]"
+A,9mm,P03,Trasera,1,338,210,9,"[(270, 55, 40, 100)]"
+A,9mm,P04,Izquierda,1,274,210,9,[]
+A,9mm,P05,Derecha,1,274,210,9,"[(87, 55, 100, 100)]"
+A,9mm,P06,Marco térmico,1,274,210,9,"[(105, 83, 64, 44)]"
+A,9mm,P07,Puente cinturón,2,106,102,9,"[(53, 12, 4.5), (53, 90, 4.5)]"
+A,9mm,P08,Calce puente,4,106,24,9,"[(53, 12, 4.5)]"
+A,9mm,P09,Refuerzo interior,2,106,102,9,"[(53, 12, 4.5), (53, 90, 4.5)]"
+A,9mm,P10,Listón piso,2,274,18,9,[]
+A,9mm,P11,Respaldo bisagra,2,60,25,9,[]
+A,9mm,P12,Respaldo cierre,1,48,24,9,[]

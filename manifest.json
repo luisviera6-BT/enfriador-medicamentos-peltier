@@ -1,0 +1,11 @@
+{
+  "name": "Enfriador Peltier abierto",
+  "short_name": "Enfriador",
+  "lang": "es",
+  "start_url": "./controller.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#edf3f2",
+  "theme_color": "#0b3340",
+  "icons": [{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]
+}

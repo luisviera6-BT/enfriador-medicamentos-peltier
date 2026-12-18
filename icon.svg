@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<rect width="100" height="100" rx="22" fill="#0b3340"/>
+<g stroke="#91e8d7" stroke-width="6" stroke-linecap="round" fill="none">
+<path id="eje" d="M50 14v72M39 23l11 10 11-10M39 77l11-10 11 10"/>
+<use href="#eje" transform="rotate(60 50 50)"/><use href="#eje" transform="rotate(120 50 50)"/>
+</g></svg>

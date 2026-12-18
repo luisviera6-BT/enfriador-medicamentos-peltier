@@ -1,0 +1,157 @@
+size,market,group,item,qty,currency,unit,total,date,url,basis,source_currency,source_unit
+B,US,Cooling,TEC1-12706 kit 120x100 sink 60x40 block 90 fan paste and fasteners,1,USD,15.0000,15.0000,2026-12-13,https://electronicsecuador.com/product/kits-de-celda-peltier/,EC reference,USD,15
+B,US,Cooling,Sunon MF40101V1-1000U-G99 4010 12V,1,USD,6.7400,6.7400,2026-12-13,https://www.digikey.com/en/products/detail/sunon-fans/MF40101V1-1000U-G99/7927774,regional,USD,6.7400
+B,US,Cooling,XL4015 CC CV,1,USD,4.2000,4.2000,2026-12-13,https://www.plexylab.com/shop/modulo-regulador-de-voltaje-y-corriente-step-down-dc-dc-ajustable-xl4015-de-5a-2119?search=Dc%2Bto%2Bdc,EC reference,USD,4.20
+B,US,Cooling,KSD301-60-NC-P verify DC rating,1,USD,2.7500,2.7500,2026-12-13,https://abra-electronics.com/electromechanical/circuit-protection/thermal-cutoffs/ksd301-60-nc-p.html,regional,USD,2.7500
+B,US,Control,ESP32-DevKitC-32E,1,USD,10.0000,10.0000,2026-12-13,https://www.digikey.com/en/products/detail/espressif-systems/ESP32-DEVKITC-32E/12091810,regional,USD,10.0000
+B,US,Control,DS18B20+ load sensor,1,USD,7.3500,7.3500,2026-12-13,https://www.digikey.com/en/products/detail/maxim-integrated/DS18B20/956983,regional,USD,7.3500
+B,US,Control,NTCLE413E2103F102L 10k B3435,3,USD,1.6500,4.9500,2026-12-13,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/NTCLE413E2103F102L/2348991,regional,USD,1.6500
+B,US,Control,D4184 MOSFET board,1,USD,1.2900,1.2900,2026-12-13,https://protosupplies.com/product/d4184-mosfet-control-module/,regional,USD,1.2900
+B,US,Control,LM2596 set to 5 V,1,USD,1.7900,1.7900,2026-12-13,https://protosupplies.com/product/lm2596s-adjustable-dc-dc-step-down-module/,regional,USD,1.7900
+B,US,Control,6x8 cm PCB trim to 5x7,1,USD,1.3500,1.3500,2026-12-13,https://protosupplies.com/product-category/proto-and-adapter-pcbs/,regional,USD,1.3500
+B,US,Control,Adafruit 1536 active buzzer,1,USD,0.9500,0.9500,2026-12-13,https://www.adafruit.com/product/1536,regional,USD,0.9500
+B,US,Control,Resistor assortment,9,USD,0.1200,1.0800,2026-12-13,https://megatronica.cc/producto/resistencias-de-carbon-1-2w/,EC reference,USD,0.12
+B,US,Control,Two-colour LED wire and solder,1,USD,0.6500,0.6500,2026-12-13,../../costs/bom_pequena.csv,allowance,USD,0.65
+B,US,Power,GSM60B12-P1J 12 V 5 A,1,USD,23.9000,23.9000,2026-12-13,https://www.digikey.com/en/products/detail/mean-well-usa-inc/GSM60B12-P1J/7703576,regional,USD,23.9000
+B,US,Power,Qualtek 223051-01 NEMA 1-15P to C7,1,USD,4.5400,4.5400,2026-12-13,https://www.digikey.com/en/products/detail/qualtek/223051-01/7606753,regional,USD,4.5400
+B,US,Power,ZA5073 fused 5 A vehicle adapter,1,USD,11.2300,11.2300,2026-12-13,https://www.digikey.com/en/products/detail/mpd-memory-protection-devices/ZA5073/221563,regional,USD,11.2300
+B,US,Power,PJ-002AH 2.1 mm 5 A,1,USD,0.8100,0.8100,2026-12-13,https://www.digikey.com/en/products/detail/same-sky-formerly-cui-devices/PJ-002AH/408446,regional,USD,0.8100
+B,US,Power,BK/HHC fuse holder,2,USD,11.7900,23.5800,2026-12-13,https://www.digikey.com/en/products/detail/eaton-bussmann-electrical-division/BK-HHC/264863,regional,USD,11.7900
+B,US,Power,0287005.L 5 A 32 V blade fuse,2,USD,0.6800,1.3600,2026-12-13,https://www.digikey.com/en/products/detail/littelfuse-inc/0287005-L/3672097,regional,USD,0.6800
+B,US,Power,16/2 copper pair per ft 55681899,7,USD,0.7900,5.5300,2026-12-13,https://www.homedepot.com/b/Electrical-Wire/SPT-2/Copper/16-2/N-5yc1vZbm7vZ1z0rqh8Z1z1uhaaZ1z25hdx,regional,USD,0.7900
+B,US,Power,TVS reverse protection cutoff and terminals,1,USD,6.0000,6.0000,2026-12-13,../../costs/bom_pequena.csv,allowance,USD,6
+B,US,Enclosure,Plytanium 112590 sheet 4x8 ft,0.14,USD,23.5800,3.301200,2026-12-13,https://www.homedepot.com/b/Lumber-Composites-Plywood-Sheathing-Plywood/11-32/N-5yc1vZc7q5Z1z0mco7,regional,USD,23.5800
+B,US,Enclosure,XPS 52DDNGX per m2 trim to 40 mm,0.20,USD,21.1174,4.223480,2026-12-13,https://www.homedepot.com/b/Building-Materials-Insulation-Foam-Board-Insulation/2-in/XPS/N-5yc1vZbaxxZ1z0w1xoZ1z0z6k1,regional,USD,21.1174
+B,US,Enclosure,PE film 0.2 mm per m2,0.20,USD,0.5900,0.118000,2026-12-13,https://ecuador.generadordeprecios.info/obra_nueva/Aislamientos_e_impermeabilizaciones/Aislamientos_termicos/Suelos_flotantes/NAL050_Aislamiento_termico_de_suelos_flota.html,EC reference,USD,0.59
+B,US,Enclosure,Sealing tape per m,2,USD,0.4200,0.8400,2026-12-13,https://ecuador.generadordeprecios.info/obra_nueva/Aislamientos_e_impermeabilizaciones/Aislamientos_termicos/Suelos_flotantes/NAL050_Aislamiento_termico_de_suelos_flota.html,EC reference,USD,0.42
+B,US,Enclosure,Spar urethane per litre,0.20,USD,31.6795,6.335900,2026-12-13,https://www.homedepot.com/b/Paint-Wood-Finishes/1-Quart/Water-Based/Spar-Urethane/N-5yc1vZ2fkojw4Z1z1dqtdZ1z1p6mzZ1z26xgn,regional,USD,31.6795
+B,US,Enclosure,Wood glue 8 oz,1,USD,4.9800,4.9800,2026-12-13,https://www.homedepot.com/b/Paint-Paint-Supplies-Adhesives-Wood-Adhesive/Gorilla/Glue/General/N-5yc1vZ2fkoqdcZa1uZ1z1cs5rZ1z22wgm,regional,USD,4.9800
+B,US,Enclosure,Zinc plated hinges 15397 pair,1,USD,3.4700,3.4700,2026-12-13,https://www.homedepot.com/p/202034017,regional,USD,3.4700
+B,US,Enclosure,Front latch,1,USD,1.4300,1.4300,2026-12-13,https://herrajesxame.com/producto/broche-amig-mod1-17798/,EC reference,USD,1.43
+B,US,Enclosure,No. 6 x 1 inch screws 100,1,USD,6.8700,6.8700,2026-12-13,https://www.homedepot.com/b/Hardware-Fasteners-Screws-Wood-Screws/6/Inches/100/N-5yc1vZc2blZ1z0sg16Z1z1415qZ1z1zedz,regional,USD,6.8700
+B,US,Enclosure,M4x40 stainless 842928 pair,10,USD,3.9700,39.7000,2026-12-13,https://www.homedepot.com/b/Hardware-Fasteners-Screws-Machine-Screws/Machine-Screws/2/40-mm/N-5yc1vZc27iZ1z0sfz0Z1z141n7Z1z1ygya,regional,USD,3.9700
+B,US,Enclosure,Locknut and wide washer,20,USD,0.1200,2.4000,2026-12-13,../../costs/bom_pequena.csv,allowance,USD,0.12
+B,US,Enclosure,Sewn strap and two stops per m,1,USD,4.0000,4.0000,2026-12-13,../../costs/bom_pequena.csv,allowance,USD,4
+B,US,Enclosure,Gasket PU adhesive and spacers per m,1,USD,3.0000,3.0000,2026-12-13,../../costs/bom_pequena.csv,allowance,USD,3
+B,US,Enclosure,Inland PETG kg,0.105,USD,11.9900,1.2589500,2026-12-13,https://www.microcenter.com/product/503745/inland,regional,USD,11.9900
+B,US,Enclosure,Elegoo TPU 95A kg,0.30,USD,17.9900,5.397000,2026-12-13,https://us.elegoo.com/products/tpu-filament-1-75mm-colored-1kg,regional,USD,17.9900
+B,US,TOTAL,,,USD,,222.3745300,2026-12-13,,,,
+B,US,Alternative,ULINE S-13376 box of 96,1,USD,26,26,2026-12-13,https://www.uline.com/Product/Detail/S-13376/Insulated-Shippers-and-Supplies/Cold-Packs-3-oz,optional,USD,26
+A,US,Cooling,TEC1-12706 kit 120x100 sink 60x40 block 90 fan paste and fasteners,1,USD,15.0000,15.0000,2026-12-13,https://electronicsecuador.com/product/kits-de-celda-peltier/,EC reference,USD,15
+A,US,Cooling,Sunon MF40101V1-1000U-G99 4010 12V,1,USD,6.7400,6.7400,2026-12-13,https://www.digikey.com/en/products/detail/sunon-fans/MF40101V1-1000U-G99/7927774,regional,USD,6.7400
+A,US,Cooling,XL4015 CC CV,1,USD,4.2000,4.2000,2026-12-13,https://www.plexylab.com/shop/modulo-regulador-de-voltaje-y-corriente-step-down-dc-dc-ajustable-xl4015-de-5a-2119?search=Dc%2Bto%2Bdc,EC reference,USD,4.20
+A,US,Cooling,KSD301-60-NC-P verify DC rating,1,USD,2.7500,2.7500,2026-12-13,https://abra-electronics.com/electromechanical/circuit-protection/thermal-cutoffs/ksd301-60-nc-p.html,regional,USD,2.7500
+A,US,Control,ESP32-DevKitC-32E,1,USD,10.0000,10.0000,2026-12-13,https://www.digikey.com/en/products/detail/espressif-systems/ESP32-DEVKITC-32E/12091810,regional,USD,10.0000
+A,US,Control,DS18B20+ load sensor,1,USD,7.3500,7.3500,2026-12-13,https://www.digikey.com/en/products/detail/maxim-integrated/DS18B20/956983,regional,USD,7.3500
+A,US,Control,NTCLE413E2103F102L 10k B3435,3,USD,1.6500,4.9500,2026-12-13,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/NTCLE413E2103F102L/2348991,regional,USD,1.6500
+A,US,Control,D4184 MOSFET board,1,USD,1.2900,1.2900,2026-12-13,https://protosupplies.com/product/d4184-mosfet-control-module/,regional,USD,1.2900
+A,US,Control,LM2596 set to 5 V,1,USD,1.7900,1.7900,2026-12-13,https://protosupplies.com/product/lm2596s-adjustable-dc-dc-step-down-module/,regional,USD,1.7900
+A,US,Control,6x8 cm PCB trim to 5x7,1,USD,1.3500,1.3500,2026-12-13,https://protosupplies.com/product-category/proto-and-adapter-pcbs/,regional,USD,1.3500
+A,US,Control,Adafruit 1536 active buzzer,1,USD,0.9500,0.9500,2026-12-13,https://www.adafruit.com/product/1536,regional,USD,0.9500
+A,US,Control,Resistor assortment,9,USD,0.1200,1.0800,2026-12-13,https://megatronica.cc/producto/resistencias-de-carbon-1-2w/,EC reference,USD,0.12
+A,US,Control,Two-colour LED wire and solder,1,USD,0.6500,0.6500,2026-12-13,../../costs/bom_grande.csv,allowance,USD,0.65
+A,US,Power,GSM60B12-P1J 12 V 5 A,1,USD,23.9000,23.9000,2026-12-13,https://www.digikey.com/en/products/detail/mean-well-usa-inc/GSM60B12-P1J/7703576,regional,USD,23.9000
+A,US,Power,Qualtek 223051-01 NEMA 1-15P to C7,1,USD,4.5400,4.5400,2026-12-13,https://www.digikey.com/en/products/detail/qualtek/223051-01/7606753,regional,USD,4.5400
+A,US,Power,ZA5073 fused 5 A vehicle adapter,1,USD,11.2300,11.2300,2026-12-13,https://www.digikey.com/en/products/detail/mpd-memory-protection-devices/ZA5073/221563,regional,USD,11.2300
+A,US,Power,PJ-002AH 2.1 mm 5 A,1,USD,0.8100,0.8100,2026-12-13,https://www.digikey.com/en/products/detail/same-sky-formerly-cui-devices/PJ-002AH/408446,regional,USD,0.8100
+A,US,Power,BK/HHC fuse holder,2,USD,11.7900,23.5800,2026-12-13,https://www.digikey.com/en/products/detail/eaton-bussmann-electrical-division/BK-HHC/264863,regional,USD,11.7900
+A,US,Power,0287005.L 5 A 32 V blade fuse,2,USD,0.6800,1.3600,2026-12-13,https://www.digikey.com/en/products/detail/littelfuse-inc/0287005-L/3672097,regional,USD,0.6800
+A,US,Power,16/2 copper pair per ft 55681899,7,USD,0.7900,5.5300,2026-12-13,https://www.homedepot.com/b/Electrical-Wire/SPT-2/Copper/16-2/N-5yc1vZbm7vZ1z0rqh8Z1z1uhaaZ1z25hdx,regional,USD,0.7900
+A,US,Power,TVS reverse protection cutoff and terminals,1,USD,6.0000,6.0000,2026-12-13,../../costs/bom_grande.csv,allowance,USD,6
+A,US,Enclosure,Plytanium 112590 sheet 4x8 ft,0.22,USD,23.5800,5.187600,2026-12-13,https://www.homedepot.com/b/Lumber-Composites-Plywood-Sheathing-Plywood/11-32/N-5yc1vZc7q5Z1z0mco7,regional,USD,23.5800
+A,US,Enclosure,XPS 52DDNGX per m2 trim to 40 mm,0.44,USD,21.1174,9.291656,2026-12-13,https://www.homedepot.com/b/Building-Materials-Insulation-Foam-Board-Insulation/2-in/XPS/N-5yc1vZbaxxZ1z0w1xoZ1z0z6k1,regional,USD,21.1174
+A,US,Enclosure,PE film 0.2 mm per m2,0.45,USD,0.5900,0.265500,2026-12-13,https://ecuador.generadordeprecios.info/obra_nueva/Aislamientos_e_impermeabilizaciones/Aislamientos_termicos/Suelos_flotantes/NAL050_Aislamiento_termico_de_suelos_flota.html,EC reference,USD,0.59
+A,US,Enclosure,Sealing tape per m,4,USD,0.4200,1.6800,2026-12-13,https://ecuador.generadordeprecios.info/obra_nueva/Aislamientos_e_impermeabilizaciones/Aislamientos_termicos/Suelos_flotantes/NAL050_Aislamiento_termico_de_suelos_flota.html,EC reference,USD,0.42
+A,US,Enclosure,Spar urethane per litre,0.35,USD,31.6795,11.087825,2026-12-13,https://www.homedepot.com/b/Paint-Wood-Finishes/1-Quart/Water-Based/Spar-Urethane/N-5yc1vZ2fkojw4Z1z1dqtdZ1z1p6mzZ1z26xgn,regional,USD,31.6795
+A,US,Enclosure,Wood glue 8 oz,1,USD,4.9800,4.9800,2026-12-13,https://www.homedepot.com/b/Paint-Paint-Supplies-Adhesives-Wood-Adhesive/Gorilla/Glue/General/N-5yc1vZ2fkoqdcZa1uZ1z1cs5rZ1z22wgm,regional,USD,4.9800
+A,US,Enclosure,Zinc plated hinges 15397 pair,1,USD,3.4700,3.4700,2026-12-13,https://www.homedepot.com/p/202034017,regional,USD,3.4700
+A,US,Enclosure,Front latch,1,USD,1.4300,1.4300,2026-12-13,https://herrajesxame.com/producto/broche-amig-mod1-17798/,EC reference,USD,1.43
+A,US,Enclosure,No. 6 x 1 inch screws 100,1,USD,6.8700,6.8700,2026-12-13,https://www.homedepot.com/b/Hardware-Fasteners-Screws-Wood-Screws/6/Inches/100/N-5yc1vZc2blZ1z0sg16Z1z1415qZ1z1zedz,regional,USD,6.8700
+A,US,Enclosure,M4x40 stainless 842928 pair,8,USD,3.9700,31.7600,2026-12-13,https://www.homedepot.com/b/Hardware-Fasteners-Screws-Machine-Screws/Machine-Screws/2/40-mm/N-5yc1vZc27iZ1z0sfz0Z1z141n7Z1z1ygya,regional,USD,3.9700
+A,US,Enclosure,Locknut and wide washer,20,USD,0.1200,2.4000,2026-12-13,../../costs/bom_grande.csv,allowance,USD,0.12
+A,US,Enclosure,Sewn strap and two stops per m,1.25,USD,4.0000,5.000000,2026-12-13,../../costs/bom_grande.csv,allowance,USD,4
+A,US,Enclosure,Gasket PU adhesive and spacers per m,1.5,USD,3.0000,4.50000,2026-12-13,../../costs/bom_grande.csv,allowance,USD,3
+A,US,Enclosure,Inland PETG kg,0.51,USD,11.9900,6.114900,2026-12-13,https://www.microcenter.com/product/503745/inland,regional,USD,11.9900
+A,US,Enclosure,Elegoo TPU 95A kg,0.30,USD,17.9900,5.397000,2026-12-13,https://us.elegoo.com/products/tpu-filament-1-75mm-colored-1kg,regional,USD,17.9900
+A,US,Enclosure,savENRG OM05P-5X6-100V box of 50,0.04,USD,200.0000,8.000000,2026-12-13,https://savenrg-pcm-pouch.com/products/savenrg-cool-packs,US import,USD,200
+A,US,Enclosure,M4x50 bridge bolts,4,USD,0.3500,1.4000,2026-12-13,../../costs/bom_grande.csv,allowance,USD,0.35
+A,US,TOTAL,,,USD,,243.884481,2026-12-13,,,,
+A,US,Alternative,ULINE S-13376 box of 96,1,USD,26,26,2026-12-13,https://www.uline.com/Product/Detail/S-13376/Insulated-Shippers-and-Supplies/Cold-Packs-3-oz,optional,USD,26
+B,CA,Cooling,TEC1-12706 kit 120x100 sink 60x40 block 90 fan paste and fasteners,1,CAD,21.5213,21.5213,2026-12-13,https://electronicsecuador.com/product/kits-de-celda-peltier/,EC reference,USD,15
+B,CA,Cooling,Sunon MF40101V1-1000U-G99 4010 12V,1,CAD,10.5300,10.5300,2026-12-13,https://www.digikey.ca/en/products/detail/sunon-fans/MF40101V1-1000U-G99/7927774,regional,CAD,10.5300
+B,CA,Cooling,XL4015 CC CV,1,CAD,6.0260,6.0260,2026-12-13,https://www.plexylab.com/shop/modulo-regulador-de-voltaje-y-corriente-step-down-dc-dc-ajustable-xl4015-de-5a-2119?search=Dc%2Bto%2Bdc,EC reference,USD,4.20
+B,CA,Cooling,KSD301-60-NC-P verify DC rating,1,CAD,3.9456,3.9456,2026-12-13,https://abra-electronics.com/electromechanical/circuit-protection/thermal-cutoffs/ksd301-60-nc-p.html,US reference,USD,2.7500
+B,CA,Control,ESP32-DevKitC-32E,1,CAD,15.6200,15.6200,2026-12-13,https://www.digikey.ca/en/products/detail/espressif-systems/ESP32-DEVKITC-32E/12091810,regional,CAD,15.6200
+B,CA,Control,DS18B20+ load sensor,1,CAD,11.4800,11.4800,2026-12-13,https://www.digikey.ca/en/products/detail/analog-devices-inc-maxim-integrated/DS18B20/956983,regional,CAD,11.4800
+B,CA,Control,NTCLE413E2103F102L 10k B3435,3,CAD,2.4700,7.4100,2026-12-13,https://www.digikey.ca/en/products/detail/vishay-beyschlag-draloric-bc-components/NTCLE413E2103F102L/2348991,regional,CAD,2.4700
+B,CA,Control,D4184 MOSFET board,1,CAD,1.8508,1.8508,2026-12-13,https://protosupplies.com/product/d4184-mosfet-control-module/,US reference,USD,1.2900
+B,CA,Control,LM2596 set to 5 V,1,CAD,2.5682,2.5682,2026-12-13,https://protosupplies.com/product/lm2596s-adjustable-dc-dc-step-down-module/,US reference,USD,1.7900
+B,CA,Control,6x8 cm PCB trim to 5x7,1,CAD,1.9369,1.9369,2026-12-13,https://protosupplies.com/product-category/proto-and-adapter-pcbs/,US reference,USD,1.3500
+B,CA,Control,Adafruit 1536 active buzzer,1,CAD,1.3630,1.3630,2026-12-13,https://www.adafruit.com/product/1536,US reference,USD,0.9500
+B,CA,Control,Resistor assortment,9,CAD,0.1722,1.5498,2026-12-13,https://megatronica.cc/producto/resistencias-de-carbon-1-2w/,EC reference,USD,0.12
+B,CA,Control,Two-colour LED wire and solder,1,CAD,0.9326,0.9326,2026-12-13,../../costs/bom_pequena.csv,allowance,USD,0.65
+B,CA,Power,GSM60B12-P1J 12 V 5 A,1,CAD,35.4900,35.4900,2026-12-13,https://www.digikey.ca/en/products/detail/mean-well-usa-inc/GSM60B12-P1J/7703576,regional,CAD,35.4900
+B,CA,Power,Qualtek 223051-01 NEMA 1-15P to C7,1,CAD,6.5300,6.5300,2026-12-13,https://www.digikey.ca/en/products/detail/qualtek/223051-01/7606753,regional,CAD,6.5300
+B,CA,Power,ZA5073 fused 5 A vehicle adapter,1,CAD,16.6800,16.6800,2026-12-13,https://www.digikey.ca/en/products/detail/mpd-memory-protection-devices/ZA5073/221563,regional,CAD,16.6800
+B,CA,Power,PJ-002AH 2.1 mm 5 A,1,CAD,1.1000,1.1000,2026-12-13,https://www.digikey.ca/en/products/detail/same-sky-formerly-cui-devices/PJ-002AH/408446,regional,CAD,1.1000
+B,CA,Power,BK/HHC fuse holder,2,CAD,14.7500,29.5000,2026-12-13,https://www.digikey.ca/en/products/detail/eaton-bussmann-electrical-division/BK-HHC-R/1877046,regional,CAD,14.7500
+B,CA,Power,0287005.L 5 A 32 V blade fuse,2,CAD,1.0100,2.0200,2026-12-13,https://www.digikey.ca/en/products/detail/littelfuse-inc/0287005-L/3672097,regional,CAD,1.0100
+B,CA,Power,16/2 copper pair per ft 55681899,7,CAD,1.1335,7.9345,2026-12-13,https://www.homedepot.com/b/Electrical-Wire/SPT-2/Copper/16-2/N-5yc1vZbm7vZ1z0rqh8Z1z1uhaaZ1z25hdx,US reference,USD,0.7900
+B,CA,Power,TVS reverse protection cutoff and terminals,1,CAD,8.6085,8.6085,2026-12-13,../../costs/bom_pequena.csv,allowance,USD,6
+B,CA,Enclosure,Standard spruce 3/8 inch sheet 4x8 ft,0.14,CAD,53.8800,7.543200,2026-12-13,https://www.homedepot.ca/s/en/home/categories/building-materials/lumber-and-composites/plywood/3-8-inch-plywood,regional,CAD,53.8800
+B,CA,Enclosure,XPS 52DDNGX per m2 trim to 40 mm,0.20,CAD,30.2982,6.059640,2026-12-13,https://www.homedepot.com/b/Building-Materials-Insulation-Foam-Board-Insulation/2-in/XPS/N-5yc1vZbaxxZ1z0w1xoZ1z0z6k1,US reference,USD,21.1174
+B,CA,Enclosure,PE film 0.2 mm per m2,0.20,CAD,0.8465,0.169300,2026-12-13,https://ecuador.generadordeprecios.info/obra_nueva/Aislamientos_e_impermeabilizaciones/Aislamientos_termicos/Suelos_flotantes/NAL050_Aislamiento_termico_de_suelos_flota.html,EC reference,USD,0.59
+B,CA,Enclosure,Sealing tape per m,2,CAD,0.6026,1.2052,2026-12-13,https://ecuador.generadordeprecios.info/obra_nueva/Aislamientos_e_impermeabilizaciones/Aislamientos_termicos/Suelos_flotantes/NAL050_Aislamiento_termico_de_suelos_flota.html,EC reference,USD,0.42
+B,CA,Enclosure,Spar urethane per litre,0.20,CAD,45.4522,9.090440,2026-12-13,https://www.homedepot.com/b/Paint-Wood-Finishes/1-Quart/Water-Based/Spar-Urethane/N-5yc1vZ2fkojw4Z1z1dqtdZ1z1p6mzZ1z26xgn,US reference,USD,31.6795
+B,CA,Enclosure,Wood glue 8 oz,1,CAD,7.1451,7.1451,2026-12-13,https://www.homedepot.com/b/Paint-Paint-Supplies-Adhesives-Wood-Adhesive/Gorilla/Glue/General/N-5yc1vZ2fkoqdcZa1uZ1z1cs5rZ1z22wgm,US reference,USD,4.9800
+B,CA,Enclosure,Zinc plated hinges 15397 pair,1,CAD,4.9786,4.9786,2026-12-13,https://www.homedepot.com/p/202034017,US reference,USD,3.4700
+B,CA,Enclosure,Front latch,1,CAD,2.0517,2.0517,2026-12-13,https://herrajesxame.com/producto/broche-amig-mod1-17798/,EC reference,USD,1.43
+B,CA,Enclosure,No. 6 x 1 inch screws 100,1,CAD,9.8567,9.8567,2026-12-13,https://www.homedepot.com/b/Hardware-Fasteners-Screws-Wood-Screws/6/Inches/100/N-5yc1vZc2blZ1z0sg16Z1z1415qZ1z1zedz,US reference,USD,6.8700
+B,CA,Enclosure,M4x40 stainless 842928 pair,10,CAD,5.6960,56.9600,2026-12-13,https://www.homedepot.com/b/Hardware-Fasteners-Screws-Machine-Screws/Machine-Screws/2/40-mm/N-5yc1vZc27iZ1z0sfz0Z1z141n7Z1z1ygya,US reference,USD,3.9700
+B,CA,Enclosure,Locknut and wide washer,20,CAD,0.1722,3.4440,2026-12-13,../../costs/bom_pequena.csv,allowance,USD,0.12
+B,CA,Enclosure,Sewn strap and two stops per m,1,CAD,5.7390,5.7390,2026-12-13,../../costs/bom_pequena.csv,allowance,USD,4
+B,CA,Enclosure,Gasket PU adhesive and spacers per m,1,CAD,4.3043,4.3043,2026-12-13,../../costs/bom_pequena.csv,allowance,USD,3
+B,CA,Enclosure,EconoFil PETG kg,0.105,CAD,15.9900,1.6789500,2026-12-13,https://filaments.ca/collections/petg,regional,CAD,15.9900
+B,CA,Enclosure,Elegoo TPU 95A kg,0.30,CAD,24.9900,7.497000,2026-12-13,https://ca.elegoo.com/collections/filaments/products/tpu-filament-1-75mm-colored-1kg,regional,CAD,24.9900
+B,CA,TOTAL,,,CAD,,322.3203300,2026-12-13,,,,
+B,CA,Alternative,ULINE S-13376 box of 96,1,CAD,35,35,2026-12-13,https://www.uline.ca/Product/Detail/S-13376/Insulated-Shippers-and-Supplies/Cold-Packs-3-oz,optional,CAD,35
+A,CA,Cooling,TEC1-12706 kit 120x100 sink 60x40 block 90 fan paste and fasteners,1,CAD,21.5213,21.5213,2026-12-13,https://electronicsecuador.com/product/kits-de-celda-peltier/,EC reference,USD,15
+A,CA,Cooling,Sunon MF40101V1-1000U-G99 4010 12V,1,CAD,10.5300,10.5300,2026-12-13,https://www.digikey.ca/en/products/detail/sunon-fans/MF40101V1-1000U-G99/7927774,regional,CAD,10.5300
+A,CA,Cooling,XL4015 CC CV,1,CAD,6.0260,6.0260,2026-12-13,https://www.plexylab.com/shop/modulo-regulador-de-voltaje-y-corriente-step-down-dc-dc-ajustable-xl4015-de-5a-2119?search=Dc%2Bto%2Bdc,EC reference,USD,4.20
+A,CA,Cooling,KSD301-60-NC-P verify DC rating,1,CAD,3.9456,3.9456,2026-12-13,https://abra-electronics.com/electromechanical/circuit-protection/thermal-cutoffs/ksd301-60-nc-p.html,US reference,USD,2.7500
+A,CA,Control,ESP32-DevKitC-32E,1,CAD,15.6200,15.6200,2026-12-13,https://www.digikey.ca/en/products/detail/espressif-systems/ESP32-DEVKITC-32E/12091810,regional,CAD,15.6200
+A,CA,Control,DS18B20+ load sensor,1,CAD,11.4800,11.4800,2026-12-13,https://www.digikey.ca/en/products/detail/analog-devices-inc-maxim-integrated/DS18B20/956983,regional,CAD,11.4800
+A,CA,Control,NTCLE413E2103F102L 10k B3435,3,CAD,2.4700,7.4100,2026-12-13,https://www.digikey.ca/en/products/detail/vishay-beyschlag-draloric-bc-components/NTCLE413E2103F102L/2348991,regional,CAD,2.4700
+A,CA,Control,D4184 MOSFET board,1,CAD,1.8508,1.8508,2026-12-13,https://protosupplies.com/product/d4184-mosfet-control-module/,US reference,USD,1.2900
+A,CA,Control,LM2596 set to 5 V,1,CAD,2.5682,2.5682,2026-12-13,https://protosupplies.com/product/lm2596s-adjustable-dc-dc-step-down-module/,US reference,USD,1.7900
+A,CA,Control,6x8 cm PCB trim to 5x7,1,CAD,1.9369,1.9369,2026-12-13,https://protosupplies.com/product-category/proto-and-adapter-pcbs/,US reference,USD,1.3500
+A,CA,Control,Adafruit 1536 active buzzer,1,CAD,1.3630,1.3630,2026-12-13,https://www.adafruit.com/product/1536,US reference,USD,0.9500
+A,CA,Control,Resistor assortment,9,CAD,0.1722,1.5498,2026-12-13,https://megatronica.cc/producto/resistencias-de-carbon-1-2w/,EC reference,USD,0.12
+A,CA,Control,Two-colour LED wire and solder,1,CAD,0.9326,0.9326,2026-12-13,../../costs/bom_grande.csv,allowance,USD,0.65
+A,CA,Power,GSM60B12-P1J 12 V 5 A,1,CAD,35.4900,35.4900,2026-12-13,https://www.digikey.ca/en/products/detail/mean-well-usa-inc/GSM60B12-P1J/7703576,regional,CAD,35.4900
+A,CA,Power,Qualtek 223051-01 NEMA 1-15P to C7,1,CAD,6.5300,6.5300,2026-12-13,https://www.digikey.ca/en/products/detail/qualtek/223051-01/7606753,regional,CAD,6.5300
+A,CA,Power,ZA5073 fused 5 A vehicle adapter,1,CAD,16.6800,16.6800,2026-12-13,https://www.digikey.ca/en/products/detail/mpd-memory-protection-devices/ZA5073/221563,regional,CAD,16.6800
+A,CA,Power,PJ-002AH 2.1 mm 5 A,1,CAD,1.1000,1.1000,2026-12-13,https://www.digikey.ca/en/products/detail/same-sky-formerly-cui-devices/PJ-002AH/408446,regional,CAD,1.1000
+A,CA,Power,BK/HHC fuse holder,2,CAD,14.7500,29.5000,2026-12-13,https://www.digikey.ca/en/products/detail/eaton-bussmann-electrical-division/BK-HHC-R/1877046,regional,CAD,14.7500
+A,CA,Power,0287005.L 5 A 32 V blade fuse,2,CAD,1.0100,2.0200,2026-12-13,https://www.digikey.ca/en/products/detail/littelfuse-inc/0287005-L/3672097,regional,CAD,1.0100
+A,CA,Power,16/2 copper pair per ft 55681899,7,CAD,1.1335,7.9345,2026-12-13,https://www.homedepot.com/b/Electrical-Wire/SPT-2/Copper/16-2/N-5yc1vZbm7vZ1z0rqh8Z1z1uhaaZ1z25hdx,US reference,USD,0.7900
+A,CA,Power,TVS reverse protection cutoff and terminals,1,CAD,8.6085,8.6085,2026-12-13,../../costs/bom_grande.csv,allowance,USD,6
+A,CA,Enclosure,Standard spruce 3/8 inch sheet 4x8 ft,0.22,CAD,53.8800,11.853600,2026-12-13,https://www.homedepot.ca/s/en/home/categories/building-materials/lumber-and-composites/plywood/3-8-inch-plywood,regional,CAD,53.8800
+A,CA,Enclosure,XPS 52DDNGX per m2 trim to 40 mm,0.44,CAD,30.2982,13.331208,2026-12-13,https://www.homedepot.com/b/Building-Materials-Insulation-Foam-Board-Insulation/2-in/XPS/N-5yc1vZbaxxZ1z0w1xoZ1z0z6k1,US reference,USD,21.1174
+A,CA,Enclosure,PE film 0.2 mm per m2,0.45,CAD,0.8465,0.380925,2026-12-13,https://ecuador.generadordeprecios.info/obra_nueva/Aislamientos_e_impermeabilizaciones/Aislamientos_termicos/Suelos_flotantes/NAL050_Aislamiento_termico_de_suelos_flota.html,EC reference,USD,0.59
+A,CA,Enclosure,Sealing tape per m,4,CAD,0.6026,2.4104,2026-12-13,https://ecuador.generadordeprecios.info/obra_nueva/Aislamientos_e_impermeabilizaciones/Aislamientos_termicos/Suelos_flotantes/NAL050_Aislamiento_termico_de_suelos_flota.html,EC reference,USD,0.42
+A,CA,Enclosure,Spar urethane per litre,0.35,CAD,45.4522,15.908270,2026-12-13,https://www.homedepot.com/b/Paint-Wood-Finishes/1-Quart/Water-Based/Spar-Urethane/N-5yc1vZ2fkojw4Z1z1dqtdZ1z1p6mzZ1z26xgn,US reference,USD,31.6795
+A,CA,Enclosure,Wood glue 8 oz,1,CAD,7.1451,7.1451,2026-12-13,https://www.homedepot.com/b/Paint-Paint-Supplies-Adhesives-Wood-Adhesive/Gorilla/Glue/General/N-5yc1vZ2fkoqdcZa1uZ1z1cs5rZ1z22wgm,US reference,USD,4.9800
+A,CA,Enclosure,Zinc plated hinges 15397 pair,1,CAD,4.9786,4.9786,2026-12-13,https://www.homedepot.com/p/202034017,US reference,USD,3.4700
+A,CA,Enclosure,Front latch,1,CAD,2.0517,2.0517,2026-12-13,https://herrajesxame.com/producto/broche-amig-mod1-17798/,EC reference,USD,1.43
+A,CA,Enclosure,No. 6 x 1 inch screws 100,1,CAD,9.8567,9.8567,2026-12-13,https://www.homedepot.com/b/Hardware-Fasteners-Screws-Wood-Screws/6/Inches/100/N-5yc1vZc2blZ1z0sg16Z1z1415qZ1z1zedz,US reference,USD,6.8700
+A,CA,Enclosure,M4x40 stainless 842928 pair,8,CAD,5.6960,45.5680,2026-12-13,https://www.homedepot.com/b/Hardware-Fasteners-Screws-Machine-Screws/Machine-Screws/2/40-mm/N-5yc1vZc27iZ1z0sfz0Z1z141n7Z1z1ygya,US reference,USD,3.9700
+A,CA,Enclosure,Locknut and wide washer,20,CAD,0.1722,3.4440,2026-12-13,../../costs/bom_grande.csv,allowance,USD,0.12
+A,CA,Enclosure,Sewn strap and two stops per m,1.25,CAD,5.7390,7.173750,2026-12-13,../../costs/bom_grande.csv,allowance,USD,4
+A,CA,Enclosure,Gasket PU adhesive and spacers per m,1.5,CAD,4.3043,6.45645,2026-12-13,../../costs/bom_grande.csv,allowance,USD,3
+A,CA,Enclosure,EconoFil PETG kg,0.51,CAD,15.9900,8.154900,2026-12-13,https://filaments.ca/collections/petg,regional,CAD,15.9900
+A,CA,Enclosure,Elegoo TPU 95A kg,0.30,CAD,24.9900,7.497000,2026-12-13,https://ca.elegoo.com/collections/filaments/products/tpu-filament-1-75mm-colored-1kg,regional,CAD,24.9900
+A,CA,Enclosure,savENRG OM05P-5X6-100V box of 50,0.04,CAD,286.9501,11.478004,2026-12-13,https://savenrg-pcm-pouch.com/products/savenrg-cool-packs,US import,USD,200
+A,CA,Enclosure,M4x50 bridge bolts,4,CAD,0.5022,2.0088,2026-12-13,../../costs/bom_grande.csv,allowance,USD,0.35
+A,CA,TOTAL,,,CAD,,354.294607,2026-12-13,,,,
+A,CA,Alternative,ULINE S-13376 box of 96,1,CAD,35,35,2026-12-13,https://www.uline.ca/Product/Detail/S-13376/Insulated-Shippers-and-Supplies/Cold-Packs-3-oz,optional,CAD,35

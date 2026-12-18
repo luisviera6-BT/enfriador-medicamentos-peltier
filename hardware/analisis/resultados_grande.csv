@@ -1,0 +1,25 @@
+caso,FS1,FS2,objetivo,estado
+Piso 3 g,2.12,4.25,2.5,OK
+Puente 5 g,3.95,7.9,3,OK
+Puente lateral 3 g,6.59,13.17,3,OK
+Piso sobre asa,3.87,7.75,3,OK
+Puente único 5 g,1.98,3.95,3,OK
+Puente único 3 g,3.29,6.59,3,OK
+Asa cosida,1.26,4.21,3,OK
+Apoyo madera M4,0.97,3.88,3,OK
+Corte M4,2.96,5.91,3,OK
+Rosca a tracción,2.65,5.29,3,OK
+Apriete arandela,0.42,4.88,3,OK
+Cola piso 3 g,6.92,27.67,2.5,OK
+Tapa 50 N,0.89,2.66,2.5,OK
+Tope textil,1.58,7.88,2.5,OK
+Pasador bisagra,14.14,6.23,2.5,OK
+Hoja en tope,1.49,3.35,2.5,OK
+Atasco hoja,0.09,0.21,2.5,FALLA
+Atasco apoyo M4,0.24,0.47,2.5,FALLA
+Esquina G 11.2,0.27,0.32,2.5,FALLA
+Esquina G 6.72,0.24,0.28,2.5,FALLA
+Pata G 11.2,0.56,0.75,2.5,FALLA
+Pata G 6.72,0.45,0.6,2.5,FALLA
+Cuatro patas G 11.2,1.02,1.41,2.5,FALLA
+Cuatro patas G 6.72,0.81,1.11,2.5,FALLA

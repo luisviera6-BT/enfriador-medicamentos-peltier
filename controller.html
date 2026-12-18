@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Enfriador Peltier abierto · Control y simulación</title>
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icon.svg">
+<meta name="theme-color" content="#0b3340">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#edf3f2;color:#133744;font:16px/1.48 system-ui,sans-serif}
+main,header{width:min(1140px,94%);margin:auto}
+header,.fila,label,footer{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{padding:24px 0;font-weight:650}
+small,.tag{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+.tag{color:#006d66}
+h1{font-size:clamp(30px,5vw,56px);letter-spacing:-.055em;line-height:1.05;margin:10px 0 22px}
+aside,#aviso{background:#fff3d9;border-left:4px solid #e99d26;padding:13px 18px;border-radius:8px;font-size:14px;color:#674516}
+section,.panel{background:white;border:1px solid #d7e4e3;border-radius:20px;padding:22px;min-width:0}
+.grid{display:grid;grid-template-columns:1.2fr 1fr;gap:18px;margin:18px 0}
+#visor{background:#0b3340;color:#efffff;border:0;display:flex;flex-direction:column;justify-content:space-between}
+svg{width:100%;display:block}
+button,select{font:inherit;border-radius:10px;padding:10px;cursor:pointer}
+button{background:#174857;color:#bcfff0;border:1px solid #57828a;font-size:14px}
+select{width:100%;background:#f3f8f7;color:inherit;border:1px solid #aec7c7;font-weight:600}
+input{width:100%;accent-color:#007d73;margin:10px 0}
+label{font-weight:550;margin:14px 0 4px}
+output{color:#006d66;font-weight:750}
+h2{margin:0 0 12px;font-size:21px;letter-spacing:-.03em}
+p{margin:8px 0;font-size:14px}
+#ruta{color:#91e8d7}
+body{padding-bottom:var(--espacio,180px);overflow-wrap:anywhere}
+#principal,nav{background:#0b3340;color:white}
+#principal,#control,footer,details{margin:16px 0}
+#grados{font-size:clamp(40px,8vw,84px);font-weight:750;display:block;line-height:1.2}
+#termometro,.acciones{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0}
+#alarma,#banda{color:#163b41;background:#b6f6e7;padding:8px;border-radius:8px}
+#alarma.error,#banda.fuera{background:#ffdfc2;color:#892500}
+#visor select{color:#133744;margin-bottom:12px}
+#visor a{color:#97ece0}
+#datos,#lecturas,.mandos{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+article{background:#edf6f5;padding:12px;border-radius:12px;font-size:14px}
+article b{display:block;font-size:20px}
+#datos{grid-template-columns:repeat(4,1fr)}
+#historial{margin-top:12px}
+summary{font-weight:650;cursor:pointer}
+button,select,summary{min-height:48px}
+button:disabled{opacity:.55;cursor:default}
+button[aria-pressed=true],#conectar{background:#006d66;color:white}
+nav{position:fixed;bottom:0;left:0;right:0;z-index:4;text-align:center;padding:6px 8px max(4px,env(safe-area-inset-bottom))}
+nav div{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;max-width:680px;margin:4px auto}
+nav button{padding:3px;font-size:13px}
+nav a{min-height:48px;display:grid;place-items:center;color:#dcf7f4;text-decoration:none}
+nav a[aria-current]{background:#175767;border-radius:9px}
+#origen{font-size:13px}
+@media(max-width:780px){
+.grid,.mandos{grid-template-columns:100%}
+section{padding:14px}
+#datos{grid-template-columns:repeat(2,1fr)}
+article b{font-size:16px}
+footer{flex-wrap:wrap}
+}
+#tapa{transform:matrix(1,0,.12,-.77,145,116);transition:transform .35s}
+.cerrada #tapa{transform:matrix(1,0,-.85,.52,145,116)}
+#plegada,.cerrada #sello{visibility:hidden}
+.cerrada #plegada{visibility:visible}
+@media(prefers-reduced-motion:reduce){#tapa{transition:none}}
+</style>
+<header><span>❄　Luis Viera</span><span class="tag">Laboratorio abierto</span></header>
+<main id="inicio">
+<h1>Enfriador Peltier abierto</h1>
+<section id="principal" aria-label="Temperatura de la carga">
+<small>Carga · <span id="estado"></span></small>
+<div id="termometro"><span id="grados"></span><strong id="banda" role="status"></strong></div>
+<div id="alarma" role="alert"></div>
+</section>
+<aside><strong>Proyecto abierto de ingeniería en fase de validación. NO es dispositivo médico certificado.</strong> Rendimiento térmico basado en simulación numérica pendiente de ensayo real en banco. Nunca usar con insulina, vacunas o biológicos críticos sin termómetro independiente calibrado y validación previa.</aside>
+<section id="control">
+<div class="mandos"><div>
+<h2>Control desde el celular</h2>
+<label for="via">Conexión</label>
+<select id="via"><option value="ble">Bluetooth BLE</option><option value="wifi">Wi-Fi local</option><option value="demo">Demo / Simulador</option></select>
+<div id="red" hidden><label for="ip">IPv4 del equipo</label><input id="ip" value="192.168.4.1" inputmode="decimal">
+<p>Únete a Enfriador-Medicinas-AP con la credencial privada que configuraste. Pages en HTTPS puede bloquear HTTP por contenido mixto. Abre esta misma app servida por el ESP32 en http://192.168.4.1. Instalar la PWA no garantiza evitar el bloqueo.</p></div>
+<p id="ayuda"></p>
+<div class="acciones"><button id="conectar">Conectar</button><button id="salir">Desconectar</button></div>
+</div><div>
+
+<div id="lecturas"></div>
+<svg id="historial" viewBox="0 0 680 150" role="img" aria-label="Histórico de la temperatura de la carga en esta sesión. Banda verde de 2 a 8 grados."></svg>
+
+</div></div>
+<p id="mensaje" role="status"></p>
+<div class="acciones"><button id="sonido" aria-pressed="false">Activar sonido</button><button id="exportar">Exportar sesión CSV</button><button id="historico" hidden>CSV del ESP32</button></div>
+<details><summary>Instalación y límites del control</summary>
+<p>La caja no tiene pantalla. Este es su único panel. El LED del nicho solo indica encendido en verde fijo, celular conectado en verde intermitente, fuera de 2–8 °C en rojo fijo y bloqueo o baja tensión en rojo intermitente.</p>
+<p>Desde HTTPS, elige instalar o añadir al inicio en el menú del navegador compatible. Bluetooth requiere permiso y contexto seguro. La demo se puede abrir como archivo. Al desconectar, el equipo mantiene el último modo. Para detener el TEC, pulsa Apagado y comprueba la lectura. El audio puede suspenderse en segundo plano.</p>
+<p>Enfriar busca 3–4 °C. Medicinas usa histéresis de 5–7 °C. La salida muestra la consigna PWM, sin medir corriente. La potencia Peltier es una estimación a partir de esa consigna y de las temperaturas. El histórico grafica la carga de la sesión actual. Cada nueva conexión o cambio de condiciones de demo reinicia el CSV de sesión.</p></details>
+</section>
+<div class="grid">
+<section id="visor">
+<label for="tamano">Versión del diseño y la simulación</label>
+<select id="tamano"><option value="pequena">Pequeña · 8 alojamientos</option><option value="grande">Grande · 30 tubos</option></select>
+<small id="caja"></small><p id="camara"></p><div class="acciones"><button id="abrir" aria-pressed="false">Cerrar tapa</button><button id="asa" aria-pressed="false" disabled>Alzar asa</button></div>
+<svg viewBox="0 0 520 368" role="img" aria-label="Caja de madera con correa, nicho frontal y entrada derecha">
+<defs><pattern id="panal" width="7" height="8" patternUnits="userSpaceOnUse"><path d="M3 0L6 2V6L3 8L0 6V2Z" fill="#123543" stroke="#54b8b3"/></pattern></defs>
+<path d="M65 285v49h40v-49M300 285v49h40v-49" stroke="#fa9258" stroke-width="12"/>
+<path d="M60 168H358V321H60Z" fill="#cf9254"/>
+<path d="M358 168L443 116V269L358 321Z" fill="#965834"/>
+<path d="M60 168L145 116H443L358 168Z" fill="#ffdea3"/>
+<path d="M124 156L166 130H306L264 156Z" fill="#98ede5" stroke="#528b8c" stroke-width="7"/>
+<g id="bandeja" fill="#346b79"><rect x="134" y="144" width="122" height="10" rx="4"/><rect x="155" y="133" width="122" height="10" rx="4"/></g>
+<g id="tubos" transform="matrix(1 0 -1.6 1 166 131)" fill="#23536a"></g>
+<path d="M373 188L427 155V240L373 273ZM290 202H330V280H290Z" fill="url(#panal)"/>
+<rect x="286" y="287" width="44" height="22" rx="3" fill="#153441"/><circle cx="299" cy="298" r="6" fill="black" stroke="white"/><circle cx="318" cy="298" r="3" fill="#75fdbb"/>
+<path d="M125 202V285M245 202V285" stroke="#714025" stroke-width="54"/>
+<path d="M125 210V277M245 210V277" stroke="#ffdc94" stroke-width="6" stroke-dasharray="4 59"/>
+<g id="tapa"><rect width="298" height="100" fill="#e9b56e" stroke="#81552f" stroke-width="5"/><rect id="sello" x="30" y="14" width="180" height="72" fill="#cdf2ef" stroke="#20917e" stroke-width="7"/></g>
+<path d="M202 168V321" stroke="#254c5d" stroke-width="22"/>
+<path id="plegada" d="M202 168L287 116" stroke="#254c5d" stroke-width="22"/>
+<path id="elevada" style="display:none" d="M202 168V92L287 40V116" fill="none" stroke="#85cbd4" stroke-width="18"/>
+</svg>
+<p id="detalle">Cierra la tapa para alzar el asa.</p>
+<details id="resumen"><summary>Dimensiones, planos y archivos STL</summary>
+<p>Contrachapado sellado de 9 mm y XPS de 40 mm. El cinturón atraviesa los dos puentes frontales. Solo para ensayos de banco con agua. Caída sin aprobar.</p>
+<p>Ventilador de entrada de 90 mm detrás del panal derecho y escapes delante y detrás. Nicho frontal de 12 V con LED. Un TEC a 3 A.</p>
+<div id="docsP"><p>Reserva exterior de 304 × 222 × 238 mm con patas y puño plegado. Materiales prorrateados por USD 119,40, con partidas pendientes de cotizar.</p>
+<p><a href="./hardware/planos/planos_enfriador_3d.pdf">PDF · 7 láminas A3</a> · <a href="./hardware/planos/planos_enfriador_3d.dxf">DXF de presentación</a></p>
+<ol><li><a href="./hardware/planos/planos_enfriador_3d_lam1.svg">Conjunto · SVG</a></li>
+<li><a href="./hardware/planos/planos_enfriador_3d_lam2.svg">Sección longitudinal · SVG</a></li>
+<li><a href="./hardware/planos/planos_enfriador_3d_lam3.svg">Ventilación y anclajes · SVG</a></li>
+<li><a href="./hardware/planos/planos_enfriador_3d_lam4.svg">Impresión y montaje · SVG</a></li>
+<li><a href="./hardware/planos/planos_enfriador_3d_lam5.svg">Despiece y cortes · SVG</a></li>
+<li><a href="./hardware/planos/planos_enfriador_3d_lam6.svg">Nicho USB-C · SVG</a></li>
+<li><a href="./hardware/planos/planos_enfriador_3d_lam7.svg">Reserva pasiva · SVG</a></li></ol>
+<strong>STL de la pequeña</strong><p>Usar la bandeja de viales o, para la reserva pasiva, la bandeja compacta con dos guías.</p>
+<ul><li><a href="./hardware/3d_print/stl/bandeja_viales.stl">bandeja viales</a> × 1 · PETG</li>
+<li><a href="./hardware/3d_print/stl/bandeja_pasiva.stl">bandeja pasiva</a> × 1 · PETG</li>
+<li><a href="./hardware/3d_print/stl/guia_tabique.stl">guía de tabique</a> × 2 · PETG</li></ul></div>
+<div id="docsG" hidden><p>Reserva exterior de 344 × 316 × 258 mm. Dos compartimentos para gel o PCM. Materiales prorrateados por USD 146,07.</p>
+<p><a href="./hardware/planos/planos_grande.pdf">PDF · 7 láminas A3</a> · <a href="./hardware/planos/planos_grande.dxf">DXF de presentación</a></p>
+<ol><li><a href="./hardware/planos/planos_grande_lam1.svg">Conjunto · SVG</a></li>
+<li><a href="./hardware/planos/planos_grande_lam2.svg">Sección longitudinal · SVG</a></li>
+<li><a href="./hardware/planos/planos_grande_lam3.svg">Ventilación y anclajes · SVG</a></li>
+<li><a href="./hardware/planos/planos_grande_lam4.svg">Racks · SVG</a></li>
+<li><a href="./hardware/planos/planos_grande_lam5.svg">Despiece y cortes · SVG</a></li>
+<li><a href="./hardware/planos/planos_grande_lam6.svg">Nicho USB-C · SVG</a></li>
+<li><a href="./hardware/planos/planos_grande_lam7.svg">Reserva pasiva · SVG</a></li></ol>
+<strong>STL de la grande</strong><p>Montar un solo rack según el largo de los tubos.</p>
+<ul><li><a href="./hardware/3d_print/stl/rack_grande_13x75.stl">rack grande 13 × 75</a> × 1 · PETG</li>
+<li><a href="./hardware/3d_print/stl/rack_grande_13x100.stl">rack grande 13 × 100</a> × 1 · PETG</li></ul></div>
+<strong>STL comunes</strong><ul><li><a href="./hardware/3d_print/stl/panal_entrada.stl">panal entrada</a> × 1 · PETG</li>
+<li><a href="./hardware/3d_print/stl/panal_escape.stl">panal escape</a> × 2 · PETG</li>
+<li><a href="./hardware/3d_print/stl/nicho_12v.stl">nicho de 12 V</a> × 1 · PETG</li>
+<li><a href="./hardware/3d_print/stl/puno_asa.stl">puño del asa</a> × 1 · TPU</li>
+<li><a href="./hardware/3d_print/stl/junta_bloque_frio.stl">junta del bloque frío</a> × 1 · TPU</li>
+<li><a href="./hardware/3d_print/stl/esquinero.stl">esquinero</a> × 8 · TPU</li>
+<li><a href="./hardware/3d_print/stl/pata.stl">pata</a> × 4 · TPU</li></ul>
+<p>Para bolsas cortas, añadir cuatro <a href="./hardware/3d_print/stl/separador_gel.stl">separadores de PETG</a>.</p>
+<p>Los enlaces a planos funcionan en la copia del repositorio, no en la servida por el ESP32.</p></details>
+<div><strong id="ruta"></strong><p>Un módulo · DS18B20 y tres NTC · ESP32 sin pantalla · BLE + Wi-Fi</p></div>
+</section>
+<section id="calculo">
+<h2>Condiciones de ensayo</h2>
+<p><a href="#visor" id="modelo"></a> · Ensayo sin bolsas de gel ni PCM</p>
+<label for="modo">Alimentación</label>
+<select id="modo"><option value="casa">Toma doméstica 110 V CA</option><option value="auto">Auto 12 V (12,0–14,4 V)</option><option value="bat">Traslado con batería</option></select>
+<div id="vehiculo" hidden>
+<label for="v">Tensión del auto <output id="ov"></output></label><input type="range" min="12" max="14.4" step=".1" value="13.8" id="v">
+<p id="aviso">No usar por tiempo prolongado con motor apagado. Corte a 11,8 V para reducir la descarga de la batería del vehículo. Corriente regulada a 3 A.</p></div>
+<div id="paquete" hidden><label for="ah">Capacidad LiFePO4 <output id="oah"></output></label><input id="ah" type="range" min="2" max="40" value="10"></div>
+<label for="amb">Ambiente e inicio <output id="oamb"></output></label><input id="amb" type="range" min="15" max="40" value="20">
+<label for="ml">Carga de agua <output id="oml"></output></label><input id="ml" type="range" min="100" max="600" step="10" value="220">
+<p>Objetivo de 2 a 8 °C. El control enfría hasta 5 °C y vuelve a arrancar a 7 °C.</p>
+</section></div>
+<section>
+<h2>Predicción a 60 minutos</h2>
+<div id="datos" aria-live="polite"></div>
+<p id="nota"></p>
+<svg id="curva" viewBox="0 0 680 208" role="img" aria-label="Temperatura simulada de la carga durante una hora. Banda verde de 2 a 8 grados."></svg>
+<details><summary>Supuestos del cálculo</summary>
+<p>Se integra el balance de energía cada segundo con <span id="perdidas"></span>, un módulo y 5 W auxiliares. Se supone que aire y agua tienen la misma temperatura. La corriente regulada es de 3 A. Rendimientos del regulador y de la fuente del 90 % y 88 %. La autonomía supone 80 % de energía utilizable a potencia máxima.</p>
+<p>La curva supone suministro continuo y tapa cerrada. La vista de diseño es ilustrativa. El tiempo de entrada no garantiza conservación. Faltan medidas de arranque, pérdidas de cableado y gradientes interiores.</p></details>
+</section>
+<footer><span>Diseño abierto · Luis Viera</span><span>Simulación numérica · 2026</span></footer>
+</main>
+<nav id="barra" aria-label="Control y secciones">
+<span id="origen"></span>
+<div id="ordenes"><button>Apagado</button><button>Enfriar</button><button>Medicinas<br>2–8 °C</button></div>
+<div><a href="#inicio">Control</a><a href="#visor">Diseño</a><a href="#calculo">Cálculo</a></div>
+</nav>
+<script>
+const el=id=>document.getElementById(id);
+const fmt=(x,n=2)=>x.toFixed(n).replace('.',',');
+// Parámetros de simulation/simulacion.py y simulation/grande.py.
+const pequena={ua:.14925432053847554,cap:310};
+const grande={ua:.22254043290962036,cap:560};
+function termico(){return el('tamano').value==='grande'?grande:pequena}
+function paso(t,amb,ml,corriente,modelo=termico()){
+    const i=corriente,a=.05*i,b=a*(t+273.15)-i*i,d=1+1.3*a;
+    const salto=((amb-t+.76*i*i)*d+1.68*b)/((1-.38*a)*d+.55*1.68);
+    const q=(b-.55*salto)/d,u=2*i+.05*salto,h=q+i*u,p=5+i*u/.90;
+    return {u,h,p,siguiente:t+(modelo.ua*(amb-t)+.7-q)/(4.18*ml+modelo.cap)};
+}
+function simular(amb,ml,v,ah,modelo=termico()){
+  let t=amb,activo=false,entrada=null,pico=0,calor=0,energia=0;
+  const puntos=[],ajuste=3;
+  for(let s=0;s<=3600;s++){
+    if(entrada===null && t>=2 && t<=8) entrada=s;
+    activo=t>=7 || (activo && t>5);
+    const {u,h,p,siguiente}=paso(t,amb,ml,activo?ajuste:0,modelo);
+    if(activo && u>v-1) throw Error('Tensión insuficiente');
+    pico=Math.max(pico,p);
+    calor=Math.max(calor,h);
+    if(s%60===0) puntos.push(t);
+    if(s<3600){
+      energia+=p/3600;
+      t=siguiente;
+    }
+  }
+  return {entrada,pico,calor,energia,puntos,ajuste,corriente:pico/v,fuente:1.25*pico,
+    toma:pico/.88,consumo:energia/.88,horas:12.8*ah*.8/pico};
+}
+function grafico(puntos){
+  const y=t=>174-t*3.8;
+  let svg='<rect x="44" y="'+y(8)+'" width="600" height="22.8" fill="#bcf5df"/>';
+  for(const t of [2,8,20,30,40]){
+    svg+='<path stroke="#cadcdd" d="M44 '+y(t)+'h600"/><text x="8" y="'+(y(t)+5)+'">'+t+'°</text>';
+  }
+  for(let m=0;m<=60;m+=10) svg+='<text text-anchor="middle" x="'+(44+m*10)+'" y="198">'+m+' min</text>';
+  el('curva').innerHTML=svg+'<polyline fill="none" stroke="#006e71" stroke-width="3" points="'+puntos.map((t,m)=>(44+m*10)+','+y(t)).join(' ')+'"/>';
+}
+function actualizar(){
+  const g=termico()===grande;
+  el('modelo').textContent=g?'Grande · 30 tubos':'Pequeña · 8 alojamientos';
+  el('caja').textContent='Madera · '+(g?'338 × 292 × 228':'298 × 198 × 208')+' mm';
+  el('camara').textContent=g?'Cámara de 176 × 134 × 130 mm · 3,07 L · 30 tubos de 13 × 75 o 13 × 100 mm.':'Cámara de 140 × 100 × 110 mm · 1,54 L · 8 alojamientos.';
+  el('docsP').hidden=g;
+  el('docsG').hidden=!g;
+  el('bandeja').setAttribute?.('visibility',g?'hidden':'visible');
+  el('tubos').innerHTML=g?Array.from({length:30},(_,i)=>`<ellipse cx="${10+i%6*23}" cy="${2+Math.floor(i/6)*5}" rx="7" ry="2"/>`).join(''):'';
+  el('perdidas').textContent=fmt(termico().ua,3)+' W/K de fugas y '+termico().cap+' J/K de capacidad térmica adicional';
+  const modo=el('modo').value,auto=modo==='auto',bat=modo==='bat',casa=modo==='casa';
+  const v=auto?+el('v').value:bat?12.8:12,ah=+el('ah').value,amb=+el('amb').value,ml=+el('ml').value;
+  el('vehiculo').hidden=!auto;
+  el('paquete').hidden=!bat;
+  el('ov').textContent=fmt(v,1)+' V';
+  el('oah').textContent=ah+' Ah';
+  el('oamb').textContent=amb+' °C';
+  el('oml').textContent=ml+' mL';
+  el('ruta').textContent=(auto?'Auto':bat?'Batería 4S':'110 V CA → Fuente')+' → '+fmt(v,1)+' V CC → Regulador';
+  const r=simular(amb,ml,v,ah),s=r.entrada;
+  const datos=[
+    ['Entrada en 2–8 °C',s===null?'Sin ingreso en 60 min':Math.floor(s/60)+' min '+s%60+' s'],
+    ['Carga al minuto 60',fmt(r.puntos[60])+' °C'],
+    ['Corriente máx. del bus',fmt(r.corriente)+' A'],
+    ['Potencia máx. del bus',fmt(r.pico)+' W'],
+    ['Disipación máx. total',fmt(r.calor)+' W'],
+    ['Corriente del TEC',fmt(r.ajuste)+' A'],
+    [casa?'Consumo de la toma':'Consumo CC',fmt(casa?r.consumo:r.energia)+' Wh'],
+    casa?['Pico desde 110 V CA',fmt(r.toma)+' W']:bat?['Autonomía estimada',fmt(r.horas)+' h']:['Demanda en una hora',fmt(r.energia/v)+' Ah']
+  ];
+  el('datos').innerHTML=datos.map(([k,x])=>'<article>'+k+'<b>'+x+'</b></article>').join('');
+  el('nota').textContent=casa?'Fuente de 12 V con 25 % de margen calculado sobre el pico del bus ≈ '+fmt(r.fuente)+' W ('+fmt(r.fuente/12)+' A). Diseño de referencia de 60 W / 5 A.':bat?'Autonomía a potencia máxima. La curva supone energía suficiente para la hora completa.':'La caída en el cable puede adelantar el corte. Comprobar la tensión bajo carga.';
+  grafico(r.puntos);
+}
+el('abrir').onclick=()=>{
+  const baja=el('visor').classList.toggle('cerrada');
+  el('abrir').textContent=baja?'Abrir tapa':'Cerrar tapa';
+  el('asa').disabled=!baja;
+  el('detalle').textContent=baja?'Tapa cerrada · con broche frontal. Alza el asa para ver el agarre.':'Tapa abierta · sello verde. Cierra la tapa para alzar el asa.';
+  el('abrir').setAttribute('aria-pressed',String(baja));
+};
+document.querySelectorAll('input[type=range],#modo,#tamano').forEach(x=>x.oninput=()=>{actualizar();if(el('via').value==='demo') iniciar()});
+actualizar();
+// Control móvil
+el('asa').onclick=()=>{
+  const alta=el('asa').getAttribute('aria-pressed')!=='true';
+  el('asa').setAttribute('aria-pressed',String(alta));
+  el('asa').textContent=alta?'Plegar asa':'Alzar asa';
+  el('abrir').disabled=alta;
+  el('elevada').style.display=alta?'':'none';
+  el('plegada').style.display=alta?'none':'';
+  el('detalle').textContent=alta?'Eslinga de 25 mm · pliégala antes de abrir o de pasar el cinturón.':'Asa plegada al ras · puentes frontales para cinturón o correa.';
+};
+new ResizeObserver(()=>document.documentElement.style.setProperty('--espacio',el('barra').offsetHeight+20+'px')).observe(el('barra'));
+function marcarSeccion(){
+  let actual='#inicio';
+  for(const id of ['visor','calculo']){
+    if(el(id).getBoundingClientRect().top<=innerHeight*.32)actual='#'+id;
+  }
+  if(location.hash==='#visor' && innerWidth>780 && actual==='#calculo')actual='#visor';
+  document.querySelectorAll('nav a').forEach(a=>{
+    if(a.hash===actual)a.setAttribute('aria-current','location');
+    else a.removeAttribute('aria-current');
+  });
+}
+['scroll','resize','hashchange'].forEach(k=>addEventListener(k,marcarSeccion));
+marcarSeccion();
+function lectura(valor,via){
+  const valida=Number.isInteger(valor)&&valor!==999;
+  const fuera=valida&&(valor<20||valor>80);
+  el('grados').textContent=(valida?fmt(valor/10,1):'—')+' °C';
+  const banda=(valida?(fuera?'Fuera de rango':'En rango'):'Sin lectura')+' · 2–8 °C';
+  if(el('banda').textContent!==banda)el('banda').textContent=banda;
+  el('banda').classList.toggle('fuera',fuera);
+  el('origen').textContent=via?via.toUpperCase()+' · '+el('grados').textContent+' · '+el('banda').textContent:'Sin datos actuales';
+}
+const modos=['APAGADO','ENFRIAR','MEDICINAS_2_8C'];
+const botones=[...document.querySelectorAll('#ordenes button')];
+const uuid=n=>'cab1000'+n+'-72ab-4c21-a540-2184abc012ef';
+const parseBLE=v=>JSON.parse(new TextDecoder().decode(v));
+let sesion, audio, sonido=false, ultimoTono=0, filas=[], serie=[];
+const nombres=['Carga','Aire','Base A','Base B','Bus 12 V','Peltier est.'];
+function potencia(t,pwm){
+  const i=3*pwm/255,bases=[t[2],t[3]].filter(v=>v!==999);
+  const salto=bases.length&&t[0]!==999?Math.max(0,bases.reduce((a,b)=>a+b)/bases.length-t[0])/10:0;
+  return i*(2*i+.05*salto);
+}
+function historial(){
+  const datos=serie.filter(v=>v!==null);
+  if(!datos.length){el('historial').innerHTML='<text x="340" y="80" text-anchor="middle">Sin histórico en esta sesión</text>';return}
+  const alto=Math.max(10,...datos)+2,bajo=Math.min(0,...datos)-1,y=t=>130-(t-bajo)*120/(alto-bajo);
+  const salto=Math.ceil(serie.length/340),puntos=[];
+  serie.forEach((t,k)=>{if(t!==null&&k%salto===0)puntos.push((40+k*630/Math.max(1,serie.length-1)).toFixed(1)+','+y(t).toFixed(1))});
+  el('historial').innerHTML='<rect x="40" y="'+y(8)+'" width="630" height="'+(y(2)-y(8))+'" fill="#bcf5df"/>'+
+    [2,8].map(t=>'<text x="6" y="'+(y(t)+5)+'">'+t+'°</text>').join('')+
+    '<text x="670" y="146" text-anchor="end">'+serie.length+' lecturas · máx. '+fmt(Math.max(...datos),1)+' · mín. '+fmt(Math.min(...datos),1)+' °C</text>'+
+    '<polyline fill="none" stroke="#006e71" stroke-width="2.5" points="'+(puntos.length>1?puntos.join(' '):puntos[0]+' '+puntos[0])+'"/>';
+}
+const fallos=['Fallo de sonda','Sobretemperatura','Anticongelación','Tensión alta','Tensión baja','Fuera de 2–8 °C','Fallo PWM'];
+function alarma(texto,error=true){
+  el('alarma').classList.toggle('error',error);
+  if(el('alarma').textContent!==texto)el('alarma').textContent=texto;
+  if(error && sonido && Date.now()-ultimoTono>4000){
+    ultimoTono=Date.now();
+    const osc=audio.createOscillator(),gain=audio.createGain();
+    gain.gain.value=.08;
+    osc.connect(gain).connect(audio.destination);
+    osc.frequency.value=760;
+    osc.start();osc.stop(audio.currentTime+.25);
+  }
+}
+el('sonido').onclick=async()=>{
+  try{
+    audio??=new AudioContext();
+    await audio.resume();
+    sonido=!sonido;
+    el('sonido').setAttribute('aria-pressed',sonido);
+    el('sonido').textContent=sonido?'Silenciar':'Activar sonido';
+    if(sonido && el('alarma').classList.contains('error')) alarma(el('alarma').textContent);
+  }catch{el('mensaje').textContent='Audio no disponible en este navegador.'}
+};
+function mostrar(s,x){
+  if(s!==sesion)return;
+  const {t,mv,modo,pwm,avisos,ms}=x;
+  if(!Array.isArray(t)||t.length!==4||!modos.includes(modo)||
+     ![...t,mv,pwm,avisos,ms].every(Number.isInteger)||pwm<0||pwm>255||avisos<0||avisos>127)
+    throw Error('Datos inválidos');
+  if(ms===s.ms)return;
+  lectura(t[0],s.via);
+  s.ms=ms;s.fecha=Date.now();
+  const valores=t.map(v=>v===999?'—':fmt(v/10,1)+'°');
+  valores.push(fmt(mv/1000,2)+' V',fmt(potencia(t,pwm),1)+' W');
+  el('lecturas').innerHTML=nombres.map((n,i)=>'<article>'+n+'<b>'+valores[i]+'</b></article>').join('');
+  el('estado').textContent=s.via.toUpperCase()+' · '+modo.replaceAll('_',' ')+' · PWM '+Math.round(pwm*100/255)+' %';
+  botones.forEach((b,i)=>{b.disabled=false;b.setAttribute('aria-pressed',modo===modos[i])});
+  const lista=fallos.filter((_,i)=>avisos&(1<<i));
+  el('alarma').hidden=avisos===32 && (t[0]<20||t[0]>80) && t[0]!==999;
+  alarma(lista.join(' · ')||'Sin alertas activas',!!lista.length);
+  filas.push([new Date().toISOString(),s.via,ms,...t.map(v=>v===999?'':v/10),mv/1000,modo,pwm,avisos].join(','));
+  if(filas.length>7200)filas.shift();
+  serie.push(t[0]===999?null:t[0]/10);
+  if(serie.length>7200)serie.shift();
+  historial();
+  el('exportar').disabled=false;
+  el('historico').hidden=s.via!=='wifi';
+}
+function terminar(texto='Sin conexión',error=false){
+  const s=sesion;
+  sesion=null;
+  if(s){
+    clearInterval(s.timer);
+    clearInterval(s.reloj);
+    s.device?.gatt.disconnect();
+  }
+  lectura();
+  el('estado').textContent='Sin datos actuales';
+  el('lecturas').replaceChildren();
+  el('mensaje').textContent='';
+  el('salir').disabled=true;
+  el('conectar').disabled=el('via').value==='ble'&&!navigator.bluetooth;
+  el('ip').disabled=false;
+  el('historico').hidden=true;
+  el('exportar').disabled=!filas.length;
+  botones.forEach(b=>{b.disabled=true;b.setAttribute('aria-pressed',false)});
+  el('alarma').hidden=false;
+  alarma(texto,error);
+}
+function demo(s){
+  const amb=+el('amb').value,ml=+el('ml').value;
+  const v=el('modo').value==='auto'?+el('v').value:el('modo').value==='bat'?12.8:12;
+  let t=amb,marcha=false,seg=0;
+  s.modo=2;
+  s.tick=(pasos=0)=>{
+    for(let j=0;j<=pasos;j++){
+      const rapido=s.modo===1;
+      marcha=!!s.modo && t>(rapido?3:5) && (marcha||t>=(rapido?4:7));
+      const pwm=marcha?255:0;
+      const r=paso(t,amb,ml,3*pwm/255);
+      if(j===pasos){
+        const base=amb+.38*r.h;
+        s.ms=null;
+        mostrar(s,{t:[t,t,base,base].map(z=>Math.round(z*10)),mv:Math.round(v*1000),modo:modos[s.modo],
+          pwm,avisos:t>8||t<2?32:0,ms:seg*1000});
+      }else{t=r.siguiente;seg++}
+    }
+  };
+  s.tick();
+  s.timer=setInterval(()=>s.tick(30),1000);
+}
+async function bluetooth(s){
+  const d=await navigator.bluetooth.requestDevice({filters:[{services:[uuid(0)]}]});
+  if(s!==sesion)return;
+  s.device=d;
+  d.addEventListener('gattserverdisconnected',()=>{if(s===sesion)terminar('Se perdió Bluetooth. Comprueba el equipo.',true)});
+  const server=await d.gatt.connect();
+  if(s!==sesion){server.disconnect();return}
+  const servicio=await server.getPrimaryService(uuid(0));
+  s.escribir=await servicio.getCharacteristic(uuid(4));
+  const partes=[];
+  for(let i=1;i<=3;i++){
+    const c=await servicio.getCharacteristic(uuid(i));
+    c.addEventListener('characteristicvaluechanged',e=>{
+      if(s!==sesion)return;
+      try{
+        partes[i]=parseBLE(e.target.value);
+        if(i===3 && partes[1] && partes[2]!==undefined){
+          const [m,pwm,avisos,ms]=partes[3];
+          mostrar(s,{t:partes[1],mv:partes[2],modo:modos[m],pwm,avisos,ms});
+          partes.length=0;
+        }
+      }catch{terminar('Trama BLE inválida',true)}
+    });
+    await c.startNotifications();
+    partes[i]=parseBLE(await c.readValue());
+  }
+}
+async function api(s,ruta,body){
+  const opciones=body?{method:'POST',headers:{'Content-Type':'application/json'},body}:{};
+  const res=await fetch(s.url+'/api/'+ruta,{...opciones,cache:'no-store',signal:AbortSignal.timeout(ruta==='log.csv'?15000:3500)});
+  if(!res.ok)throw Error('HTTP '+res.status);
+  return res;
+}
+async function iniciar(){
+  terminar('Conectando…',false);
+  const via=el('via').value,s=sesion={via};
+  filas=[];serie=[];historial();
+  el('exportar').disabled=el('conectar').disabled=el('ip').disabled=true;
+  el('salir').disabled=false;
+  try{
+    if(via==='demo')return demo(s);
+    if(via==='ble')await bluetooth(s);
+    else{
+      const ip=el('ip').value.trim();
+      if(ip.split('.').length!==4||ip.split('.').some(n=>!/^\d{1,3}$/.test(n)||+n>255))throw Error('IP inválida');
+      s.url='http://'+ip;
+      const consultar=async()=>{
+        if(s.ocupado)return;
+        s.ocupado=true;
+        try{mostrar(s,await (await api(s,'status')).json())}
+        catch{if(s===sesion)terminar('Sin respuesta. Verifica la IP, el AP y los permisos HTTP.',true)}
+        finally{s.ocupado=false}
+      };
+      s.timer=setInterval(consultar,1000);
+      await consultar();
+    }
+    if(s!==sesion)return;
+    s.fecha=Date.now();
+    s.reloj=setInterval(()=>{if(Date.now()-s.fecha>4500)terminar('Datos vencidos. Revisa la conexión.',true)},500);
+  }catch(e){if(s===sesion)terminar('No se pudo conectar. '+e.message,true)}
+}
+botones.forEach((b,i)=>b.onclick=async()=>{
+  const s=sesion,body=JSON.stringify(modos[i]);
+  if(!s)return;
+  try{
+    if(s.via==='demo'){s.modo=i;s.tick();return}
+    if(s.via==='wifi')await api(s,'mode',body);
+    else await s.escribir.writeValueWithResponse(new TextEncoder().encode(body));
+    if(s===sesion)el('mensaje').textContent='Orden enviada. Comprueba el modo recibido arriba.';
+  }catch{if(s===sesion)el('mensaje').textContent='Orden sin confirmar. Verifica el equipo.'}
+});
+function descargar(blob,nombre){
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);a.download=nombre;a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+}
+el('exportar').onclick=()=>descargar(new Blob(['utc,via,ms,carga_C,aire_C,base1_C,base2_C,V,modo,pwm,avisos\n',filas.join('\n')],{type:'text/csv'}),'sesion.csv');
+el('historico').onclick=async()=>{
+  try{descargar(await (await api(sesion,'log.csv')).blob(),'equipo.csv')}
+  catch{el('mensaje').textContent='No se pudo leer el registro.'}
+};
+el('conectar').onclick=iniciar;
+el('salir').onclick=()=>terminar('Desconectado. El equipo conserva el modo.');
+el('via').onchange=()=>{
+  const via=el('via').value;
+  terminar();
+  el('red').hidden=via!=='wifi';
+  el('conectar').textContent=via==='demo'?'Reiniciar demo':'Conectar';
+  el('ayuda').textContent=via==='ble'?(navigator.bluetooth?'Selecciona el ESP32 cercano.':'Web Bluetooth no disponible. Usa un navegador compatible en HTTPS o elige Wi-Fi o Demo.'):
+    via==='demo'?'Simulación ×30 con las condiciones de Cálculo. La predicción siempre usa Medicinas.':'';
+  if(via==='demo')iniciar();
+};
+if(location.protocol==='http:' && /^([0-9]+[.]){3}[0-9]+$/.test(location.hostname)){
+  el('via').value='wifi';el('ip').value=location.hostname;
+}
+historial();
+el('via').onchange();
+if('serviceWorker' in navigator && location.protocol==='https:')
+  navigator.serviceWorker.register('./sw.js').catch(()=>el('mensaje').textContent='Sin caché para uso sin conexión.');
+</script>
+</html>
